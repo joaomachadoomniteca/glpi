@@ -1,0 +1,756 @@
+/* ================================================================
+   GLPI 11 - Tema Omniteca Completo
+   Baseado na identidade visual oficial
+   "Presente em tudo"
+   ================================================================ */
+
+/* ===== VARIÁVEIS DE CORES OMNITECA ===== */
+:root {
+    /* Cores principais da identidade */
+    --omniteca-primary: #FF6B35;
+    --omniteca-primary-hover: #FF8555;
+    --omniteca-primary-light: rgba(255, 107, 53, 0.1);
+    
+    /* Tons de azul escuro (do wallpaper) */
+    --omniteca-bg-dark: #1E2F3E;
+    --omniteca-bg-medium: #2C3E4F;
+    --omniteca-bg-light: #3A4D5F;
+    --omniteca-bg-card: #253544;
+    
+    /* Cores de destaque (dos cards do wallpaper) */
+    --omniteca-peach: #FFD4B3;
+    --omniteca-yellow: #FFE88C;
+    --omniteca-mint: #A8DCD9;
+    --omniteca-cream: #FFF8F0;
+    
+    /* Tons de texto */
+    --omniteca-text-primary: #FFFFFF;
+    --omniteca-text-secondary: #B8C5D3;
+    --omniteca-text-muted: #8B97A8;
+    
+    /* Bordas e divisores */
+    --omniteca-border: #3A4D5F;
+    --omniteca-border-light: rgba(255, 255, 255, 0.1);
+    
+    /* Estados */
+    --omniteca-success: #2ECC71;
+    --omniteca-danger: #E74C3C;
+    --omniteca-warning: #F39C12;
+    --omniteca-info: #3498DB;
+}
+
+/* ===== PADRÃO GEOMÉTRICO DE FUNDO ===== */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255, 107, 53, 0.02) 35px, rgba(255, 107, 53, 0.02) 70px),
+        repeating-linear-gradient(-45deg, transparent, transparent 35px, rgba(255, 107, 53, 0.02) 35px, rgba(255, 107, 53, 0.02) 70px);
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Padrão geométrico mais intenso no canto superior direito */
+body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 40%;
+    background-image: 
+        linear-gradient(45deg, transparent 45%, rgba(255, 107, 53, 0.05) 45%, rgba(255, 107, 53, 0.05) 55%, transparent 55%),
+        linear-gradient(-45deg, transparent 45%, rgba(255, 107, 53, 0.05) 45%, rgba(255, 107, 53, 0.05) 55%, transparent 55%);
+    background-size: 60px 60px;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ===== RESET GERAL ===== */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--omniteca-primary) var(--omniteca-bg-dark);
+}
+
+body {
+    background-color: var(--omniteca-bg-dark) !important;
+    color: var(--omniteca-text-secondary) !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#page {
+    background-color: transparent !important;
+}
+
+/* ===== CABEÇALHO COM LOGO ===== */
+#header {
+    background-color: var(--omniteca-bg-medium) !important;
+    border-bottom: 3px solid var(--omniteca-primary) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+    padding: 0.75rem 1.5rem !important;
+    position: relative;
+}
+
+/* Padrão geométrico sutil no header */
+#header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 200px;
+    height: 100%;
+    background-image: 
+        linear-gradient(45deg, transparent 48%, rgba(255, 107, 53, 0.05) 48%, rgba(255, 107, 53, 0.05) 52%, transparent 52%);
+    background-size: 20px 20px;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* Logo Omniteca */
+#header_logo {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    height: 50px !important;
+    position: relative;
+    z-index: 2;
+}
+
+/* Ocultar logo padrão do GLPI */
+#header_logo img {
+    display: none !important;
+}
+
+/* Logo Omniteca com ícone e texto */
+#header_logo::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color: var(--omniteca-primary);
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(255, 107, 53, 0.3);
+}
+
+/* Símbolo dentro do logo (losango) */
+#header_logo::after {
+    content: '◆';
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Texto "omniteca" */
+#header_logo a::after {
+    content: 'omniteca';
+    color: var(--omniteca-text-primary);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-left: 50px;
+}
+
+/* Subtítulo "Presente em tudo" */
+#header_logo a::before {
+    content: 'Presente em tudo';
+    position: absolute;
+    left: 52px;
+    bottom: -2px;
+    color: var(--omniteca-primary);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Barra de pesquisa no header */
+#header .form-control,
+#header input[type="text"],
+#header input[type="search"] {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid var(--omniteca-border-light) !important;
+    color: var(--omniteca-text-primary) !important;
+    border-radius: 8px !important;
+    padding: 8px 15px !important;
+    transition: all 0.3s ease;
+}
+
+#header .form-control:focus,
+#header input:focus {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    border-color: var(--omniteca-primary) !important;
+    box-shadow: 0 0 0 3px var(--omniteca-primary-light) !important;
+}
+
+#header .form-control::placeholder {
+    color: var(--omniteca-text-muted) !important;
+}
+
+/* Ícones e botões do header */
+#header .btn,
+#header .nav-link {
+    color: var(--omniteca-text-secondary) !important;
+    transition: all 0.3s ease;
+}
+
+#header .btn:hover,
+#header .nav-link:hover {
+    color: var(--omniteca-primary) !important;
+    background-color: var(--omniteca-primary-light) !important;
+    border-radius: 6px;
+}
+
+/* ===== MENU LATERAL ===== */
+#navbar-menu {
+    background-color: var(--omniteca-bg-medium) !important;
+    border-right: 1px solid var(--omniteca-border) !important;
+    padding: 1rem 0.5rem !important;
+}
+
+#navbar-menu .nav-link {
+    color: var(--omniteca-text-secondary) !important;
+    border-radius: 8px !important;
+    margin: 4px 8px !important;
+    padding: 12px 16px !important;
+    transition: all 0.3s ease;
+    border-left: 3px solid transparent;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#navbar-menu .nav-link:hover {
+    background-color: var(--omniteca-primary-light) !important;
+    color: var(--omniteca-text-primary) !important;
+    border-left-color: var(--omniteca-primary);
+    transform: translateX(2px);
+}
+
+#navbar-menu .nav-link.active,
+#navbar-menu .nav-link[aria-expanded="true"] {
+    background: linear-gradient(90deg, var(--omniteca-primary-light) 0%, transparent 100%) !important;
+    color: var(--omniteca-text-primary) !important;
+    border-left-color: var(--omniteca-primary);
+    font-weight: 600;
+}
+
+#navbar-menu .nav-link i,
+#navbar-menu .nav-link .ti,
+#navbar-menu .nav-link .fas,
+#navbar-menu .nav-link .far {
+    color: var(--omniteca-primary) !important;
+    font-size: 1.1rem;
+    min-width: 20px;
+}
+
+/* ===== ÁREA PRINCIPAL ===== */
+.central,
+.page-body,
+.main-content {
+    background-color: transparent !important;
+    padding: 1.5rem !important;
+}
+
+/* ===== CARDS COM CORES VIBRANTES ===== */
+.card {
+    background-color: var(--omniteca-bg-card) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2) !important;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+.card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+    transform: translateY(-2px);
+}
+
+/* Variações de cards com cores da identidade */
+.card:nth-child(6n+1) {
+    border-left: 4px solid var(--omniteca-primary) !important;
+}
+
+.card:nth-child(6n+2) {
+    border-left: 4px solid var(--omniteca-peach) !important;
+}
+
+.card:nth-child(6n+3) {
+    border-left: 4px solid var(--omniteca-yellow) !important;
+}
+
+.card:nth-child(6n+4) {
+    border-left: 4px solid var(--omniteca-mint) !important;
+}
+
+.card:nth-child(6n+5) {
+    border-left: 4px solid var(--omniteca-info) !important;
+}
+
+.card:nth-child(6n+6) {
+    border-left: 4px solid var(--omniteca-success) !important;
+}
+
+.card-header {
+    background-color: var(--omniteca-bg-light) !important;
+    border-bottom: 2px solid var(--omniteca-primary) !important;
+    color: var(--omniteca-text-primary) !important;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 1rem 1.25rem;
+}
+
+.card-body {
+    color: var(--omniteca-text-secondary) !important;
+    padding: 1.25rem;
+}
+
+/* ===== TABELAS ===== */
+.table {
+    color: var(--omniteca-text-secondary) !important;
+}
+
+.table thead th {
+    background-color: var(--omniteca-bg-light) !important;
+    color: var(--omniteca-text-primary) !important;
+    border: none !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    padding: 1rem !important;
+    border-bottom: 2px solid var(--omniteca-primary) !important;
+}
+
+.table tbody tr {
+    background-color: var(--omniteca-bg-card) !important;
+    border-bottom: 1px solid var(--omniteca-border) !important;
+    transition: all 0.2s ease;
+}
+
+.table tbody tr:nth-of-type(even) {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+}
+
+.table tbody tr:hover {
+    background-color: var(--omniteca-primary-light) !important;
+    border-left: 3px solid var(--omniteca-primary) !important;
+    cursor: pointer;
+}
+
+.table tbody td {
+    border: none !important;
+    padding: 1rem !important;
+    color: var(--omniteca-text-secondary) !important;
+    vertical-align: middle;
+}
+
+.table tbody td a {
+    color: var(--omniteca-primary) !important;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.table tbody td a:hover {
+    color: var(--omniteca-primary-hover) !important;
+}
+
+/* ===== BOTÕES ===== */
+.btn {
+    border-radius: 8px !important;
+    font-weight: 600;
+    padding: 10px 24px !important;
+    transition: all 0.3s ease;
+    border: none !important;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--omniteca-primary) 0%, #E55A2B 100%) !important;
+    color: #fff !important;
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--omniteca-primary-hover) 0%, var(--omniteca-primary) 100%) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4) !important;
+}
+
+.btn-secondary {
+    background-color: var(--omniteca-bg-light) !important;
+    color: var(--omniteca-text-primary) !important;
+}
+
+.btn-success {
+    background-color: var(--omniteca-success) !important;
+}
+
+.btn-danger {
+    background-color: var(--omniteca-danger) !important;
+}
+
+.btn-warning {
+    background-color: var(--omniteca-warning) !important;
+}
+
+/* ===== FORMULÁRIOS ===== */
+.form-label {
+    color: var(--omniteca-text-secondary) !important;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.form-control,
+.form-select,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    color: var(--omniteca-text-primary) !important;
+    border-radius: 8px !important;
+    padding: 10px 15px !important;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border-color: var(--omniteca-primary) !important;
+    box-shadow: 0 0 0 3px var(--omniteca-primary-light) !important;
+    color: var(--omniteca-text-primary) !important;
+}
+
+.form-control::placeholder,
+input::placeholder,
+textarea::placeholder {
+    color: var(--omniteca-text-muted) !important;
+}
+
+/* ===== BADGES ===== */
+.badge {
+    border-radius: 6px !important;
+    padding: 0.4em 0.9em !important;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.badge-primary {
+    background-color: var(--omniteca-primary) !important;
+}
+
+.badge-success {
+    background-color: var(--omniteca-success) !important;
+}
+
+.badge-danger {
+    background-color: var(--omniteca-danger) !important;
+}
+
+.badge-warning {
+    background-color: var(--omniteca-warning) !important;
+}
+
+/* ===== ALERTAS ===== */
+.alert {
+    border-radius: 10px !important;
+    border-left: 4px solid;
+    background-color: var(--omniteca-bg-card) !important;
+    color: var(--omniteca-text-secondary) !important;
+    padding: 1rem 1.25rem;
+}
+
+.alert-success {
+    border-left-color: var(--omniteca-success) !important;
+    background-color: rgba(46, 204, 113, 0.1) !important;
+}
+
+.alert-danger {
+    border-left-color: var(--omniteca-danger) !important;
+    background-color: rgba(231, 76, 60, 0.1) !important;
+}
+
+.alert-warning {
+    border-left-color: var(--omniteca-warning) !important;
+    background-color: rgba(243, 156, 18, 0.1) !important;
+}
+
+.alert-info {
+    border-left-color: var(--omniteca-info) !important;
+    background-color: rgba(52, 152, 219, 0.1) !important;
+}
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb {
+    background-color: transparent !important;
+    padding: 1rem 0;
+}
+
+.breadcrumb-item {
+    color: var(--omniteca-text-muted) !important;
+}
+
+.breadcrumb-item.active {
+    color: var(--omniteca-primary) !important;
+    font-weight: 600;
+}
+
+.breadcrumb-item a {
+    color: var(--omniteca-text-secondary) !important;
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    color: var(--omniteca-primary) !important;
+}
+
+/* ===== TABS ===== */
+.nav-tabs {
+    border-bottom: 2px solid var(--omniteca-border) !important;
+}
+
+.nav-tabs .nav-link {
+    color: var(--omniteca-text-muted) !important;
+    border: none !important;
+    border-bottom: 3px solid transparent !important;
+    background-color: transparent !important;
+    padding: 12px 20px !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--omniteca-text-secondary) !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--omniteca-primary) !important;
+    border-bottom-color: var(--omniteca-primary) !important;
+    font-weight: 600;
+}
+
+/* ===== MODAL ===== */
+.modal-content {
+    background-color: var(--omniteca-bg-card) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+.modal-header {
+    border-bottom: 2px solid var(--omniteca-primary) !important;
+    background-color: var(--omniteca-bg-light) !important;
+}
+
+.modal-title {
+    color: var(--omniteca-text-primary) !important;
+    font-weight: 600;
+}
+
+.modal-body {
+    color: var(--omniteca-text-secondary) !important;
+}
+
+.modal-footer {
+    border-top: 1px solid var(--omniteca-border) !important;
+    background-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown-menu {
+    background-color: var(--omniteca-bg-card) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3) !important;
+}
+
+.dropdown-item {
+    color: var(--omniteca-text-secondary) !important;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: var(--omniteca-primary-light) !important;
+    color: var(--omniteca-text-primary) !important;
+}
+
+/* ===== PAGINAÇÃO ===== */
+.pagination .page-link {
+    background-color: var(--omniteca-bg-card) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    color: var(--omniteca-text-secondary) !important;
+    border-radius: 6px !important;
+    margin: 0 4px;
+}
+
+.pagination .page-link:hover {
+    background-color: var(--omniteca-primary-light) !important;
+    border-color: var(--omniteca-primary) !important;
+    color: var(--omniteca-text-primary) !important;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--omniteca-primary) !important;
+    border-color: var(--omniteca-primary) !important;
+    color: #fff !important;
+}
+
+/* ===== PÁGINA DE LOGIN ===== */
+body.login-page,
+#login-page {
+    background: linear-gradient(135deg, var(--omniteca-bg-dark) 0%, var(--omniteca-bg-medium) 100%) !important;
+}
+
+.login-card,
+#loginform {
+    background-color: var(--omniteca-bg-card) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5) !important;
+    padding: 2.5rem !important;
+    max-width: 440px;
+}
+
+.login-card .card-header,
+#loginform .card-header {
+    background-color: transparent !important;
+    border-bottom: 3px solid var(--omniteca-primary) !important;
+    text-align: center;
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Logo no login */
+.login-card::before,
+#loginform::before {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1.5rem;
+    background-color: var(--omniteca-primary);
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(255, 107, 53, 0.4);
+}
+
+.login-card::after,
+#loginform::after {
+    content: '◆';
+    position: absolute;
+    top: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--omniteca-bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--omniteca-primary) 0%, #E55A2B 100%);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, var(--omniteca-primary-hover) 0%, var(--omniteca-primary) 100%);
+}
+
+/* ===== FOOTER ===== */
+#footer {
+    background-color: var(--omniteca-bg-medium) !important;
+    border-top: 2px solid var(--omniteca-border) !important;
+    color: var(--omniteca-text-muted) !important;
+    padding: 1.5rem;
+    margin-top: 3rem;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: var(--omniteca-primary) !important;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--omniteca-primary-hover) !important;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    #header_logo a::after {
+        font-size: 1.2rem;
+    }
+    
+    #header_logo a::before {
+        display: none;
+    }
+    
+    .btn {
+        padding: 8px 16px !important;
+        font-size: 0.8rem;
+    }
+}
+
+/* ===== FORÇAR REMOÇÃO DE FUNDOS BRANCOS ===== */
+.white,
+.bg-white,
+.table-light,
+.tab_bg_1,
+.tab_bg_2,
+.tab_cadre_fixe,
+.tab_cadre_fixehov {
+    background-color: var(--omniteca-bg-card) !important;
+}
+
+/* ===== CLASSES UTILITÁRIAS ===== */
+.text-omniteca {
+    color: var(--omniteca-primary) !important;
+}
+
+.bg-omniteca {
+    background-color: var(--omniteca-primary) !important;
+}
+
+.border-omniteca {
+    border-color: var(--omniteca-primary) !important;
+}

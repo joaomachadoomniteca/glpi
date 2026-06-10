@@ -1,0 +1,3181 @@
+{
+    "action": "inventory",
+    "content": {
+        "accesslog": {
+            "logdate": "2026-01-23 14:07:55"
+        },
+        "antivirus": [
+            {
+                "base_version": "1.441.624.0",
+                "company": "Microsoft Corporation",
+                "enabled": false,
+                "guid": "{D68DDC3A-831F-4fae-9E44-DA132C1ACF46}",
+                "name": "Windows Defender",
+                "uptodate": true
+            },
+            {
+                "base_version": "20260123",
+                "enabled": true,
+                "guid": "{01DAAA13-F22F-F1D3-262D-C61571BB85AD}",
+                "name": "Kaspersky Endpoint Security for Windows",
+                "uptodate": true,
+                "version": "11.23.8.637"
+            }
+        ],
+        "batteries": [
+            {
+                "capacity": 42009,
+                "chemistry": "LiP",
+                "date": "2023-09-05",
+                "manufacturer": "SMP",
+                "name": "DELL 542WP38",
+                "real_capacity": 30107,
+                "serial": "3630",
+                "voltage": 11400
+            }
+        ],
+        "bios": {
+            "bdate": "2025-08-18",
+            "bmanufacturer": "Dell Inc.",
+            "bversion": "1.25.1",
+            "mmanufacturer": "Dell Inc.",
+            "mmodel": "01NYHP",
+            "msn": "\/1HSJS04\/BRFC7003B201D2\/",
+            "skunumber": "0C1E",
+            "smanufacturer": "Dell Inc.",
+            "smodel": "Latitude 3540",
+            "ssn": "1HSJS04"
+        },
+        "controllers": [
+            {
+                "caption": "WD Green SN350 240GB (DRAM-less) \/ SN560E NVMe SSD",
+                "manufacturer": "Sandisk Corp",
+                "name": "WD Green SN350 240GB (DRAM-less) \/ SN560E NVMe SSD",
+                "pcisubsystemid": "15b7:5019",
+                "productid": "5019",
+                "type": "Controlador Padr\u00e3o NVM Express",
+                "vendorid": "15b7"
+            },
+            {
+                "caption": "Alder Lake PCH USB 3.2 xHCI Host Controller",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake PCH USB 3.2 xHCI Host Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51ed",
+                "type": "Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake-P Thunderbolt 4 USB Controller",
+                "manufacturer": "Intel Corporation",
+                "name": "Raptor Lake-P Thunderbolt 4 USB Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "a71e",
+                "type": "Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake PCH Shared SRAM",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake PCH Shared SRAM",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51ef",
+                "type": "Intel(R) Shared SRAM - 51EF",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake PCH CNVi WiFi",
+                "manufacturer": "Intel Corporation",
+                "name": "Wi-Fi 6E AX211 160MHz",
+                "pcisubsystemid": "8086:4090",
+                "productid": "51f1",
+                "type": "Intel(R) Wi-Fi 6E AX211 160MHz",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake-P PCH SPI Controller",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake-P PCH SPI Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51a4",
+                "type": "Intel(R) SPI (flash) Controller - 51A4",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake-P\/U\/H cAVS",
+                "manufacturer": "Intel Corporation",
+                "name": "Raptor Lake-P\/U\/H cAVS",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51ca",
+                "type": "Barramento da Tecnologia Intel\u00ae Smart Sound",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake PCH HECI Controller",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake PCH HECI Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51e0",
+                "type": "Intel(R) Management Engine Interface #1",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake PCH Serial IO I2C Controller #0",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake PCH Serial IO I2C Controller #0",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51e8",
+                "type": "Intel(R) Serial IO I2C Host Controller - 51E8",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake Dynamic Platform and Thermal Framework Processor Participant",
+                "manufacturer": "Intel Corporation",
+                "name": "Raptor Lake Dynamic Platform and Thermal Framework Processor Participant",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "a71d",
+                "type": "Intel(R) Innovation Platform Framework Processor Participant",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake-P\/U 2p+8e cores Host Bridge\/DRAM Controller",
+                "manufacturer": "Intel Corporation",
+                "name": "Raptor Lake-P\/U 2p+8e cores Host Bridge\/DRAM Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "a708",
+                "type": "PCI standard host CPU bridge",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake PCH-P SMBus Host Controller",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake PCH-P SMBus Host Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51a3",
+                "type": "Intel(R) SMBus - 51A3",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake PCIe 4.0 Graphics Port",
+                "manufacturer": "Intel Corporation",
+                "name": "Raptor Lake PCIe 4.0 Graphics Port",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "a74d",
+                "type": "Intel(R) PCIe RC 060 (x4) G4 - A74D",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake-P Integrated Sensor Hub",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake-P Integrated Sensor Hub",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51fc",
+                "type": "Intel(R) Integrated Sensor Solution",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "RTL8111\/8168\/8211\/8411 PCI Express Gigabit Ethernet Controller",
+                "manufacturer": "Realtek Semiconductor Co., Ltd.",
+                "name": "RTL8111\/8168\/8211\/8411 PCI Express Gigabit Ethernet Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "8168",
+                "type": "Realtek PCIe GbE Family Controller",
+                "vendorid": "10ec"
+            },
+            {
+                "caption": "GNA Scoring Accelerator module",
+                "manufacturer": "Intel Corporation",
+                "name": "GNA Scoring Accelerator module",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "a74f",
+                "type": "Intel(R) GNA Scoring Accelerator module",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake LPC\/eSPI Controller",
+                "manufacturer": "Intel Corporation",
+                "name": "Raptor Lake LPC\/eSPI Controller",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "519d",
+                "type": "Intel(R) LPC Controller - 519D",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake PCH Serial IO I2C Controller #1",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake PCH Serial IO I2C Controller #1",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51e9",
+                "type": "Intel(R) Serial IO I2C Host Controller - 51E9",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Raptor Lake-P [Iris Xe Graphics]",
+                "manufacturer": "Intel Corporation",
+                "name": "Raptor Lake-P [Iris Xe Graphics]",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "a7a1",
+                "type": "Intel(R) Iris(R) Xe Graphics",
+                "vendorid": "8086"
+            },
+            {
+                "caption": "Alder Lake PCI Express Root Port #9",
+                "manufacturer": "Intel Corporation",
+                "name": "Alder Lake PCI Express Root Port #9",
+                "pcisubsystemid": "1028:0c1e",
+                "productid": "51b0",
+                "type": "Intel(R) PCI Express Root Port #9 - 51B0",
+                "vendorid": "8086"
+            }
+        ],
+        "cpus": [
+            {
+                "core": 10,
+                "description": "Intel64 Family 6 Model 186 Stepping 3",
+                "familynumber": "6",
+                "id": "BFEBFBFF000B06A3",
+                "manufacturer": "Intel(R) Corporation",
+                "model": "186",
+                "name": "13th Gen Intel Core i5-1335U",
+                "serial": "",
+                "speed": 4059,
+                "stepping": 3,
+                "thread": 2
+            }
+        ],
+        "drives": [
+            {
+                "description": "Disco Fixo Local",
+                "encrypt_algo": "None",
+                "encrypt_name": "BitLocker",
+                "encrypt_status": "No",
+                "filesystem": "NTFS",
+                "free": 144025,
+                "label": "",
+                "letter": "C:",
+                "serial": "58D79C5B",
+                "systemdrive": true,
+                "total": 456898,
+                "type": "Local Disk",
+                "volumn": ""
+            },
+            {
+                "filesystem": "NTFS",
+                "free": 102,
+                "serial": "5E937519",
+                "systemdrive": false,
+                "total": 744,
+                "type": "Local Disk"
+            },
+            {
+                "filesystem": "FAT32",
+                "free": 144,
+                "serial": "40D761E7",
+                "systemdrive": false,
+                "total": 196,
+                "type": "Local Disk"
+            }
+        ],
+        "envs": [
+            {
+                "key": "ComSpec",
+                "val": "%SystemRoot%\\system32\\cmd.exe"
+            },
+            {
+                "key": "DriverData",
+                "val": "C:\\Windows\\System32\\Drivers\\DriverData"
+            },
+            {
+                "key": "NUMBER_OF_PROCESSORS",
+                "val": "12"
+            },
+            {
+                "key": "OS",
+                "val": "Windows_NT"
+            },
+            {
+                "key": "Path",
+                "val": "%SystemRoot%\\system32;%SystemRoot%;%SystemRoot%\\System32\\Wbem;%SYSTEMROOT%\\System32\\WindowsPowerShell\\v1.0\\;%SYSTEMROOT%\\System32\\OpenSSH\\;C:\\Program Files\\dotnet\\;C:\\instantclient"
+            },
+            {
+                "key": "PATHEXT",
+                "val": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC"
+            },
+            {
+                "key": "PROCESSOR_ARCHITECTURE",
+                "val": "AMD64"
+            },
+            {
+                "key": "PROCESSOR_IDENTIFIER",
+                "val": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel"
+            },
+            {
+                "key": "PROCESSOR_LEVEL",
+                "val": "6"
+            },
+            {
+                "key": "PROCESSOR_REVISION",
+                "val": "ba03"
+            },
+            {
+                "key": "PSModulePath",
+                "val": "%ProgramFiles%\\WindowsPowerShell\\Modules;%SystemRoot%\\system32\\WindowsPowerShell\\v1.0\\Modules"
+            },
+            {
+                "key": "PT8HOME",
+                "val": "C:\\Program Files\\Cisco Packet Tracer 9.0.0"
+            },
+            {
+                "key": "TEMP",
+                "val": "%SystemRoot%\\TEMP"
+            },
+            {
+                "key": "TMP",
+                "val": "%SystemRoot%\\TEMP"
+            },
+            {
+                "key": "USERNAME",
+                "val": "SYSTEM"
+            },
+            {
+                "key": "windir",
+                "val": "%SystemRoot%"
+            }
+        ],
+        "firewalls": [
+            {
+                "profile": "DomainProfile",
+                "status": "on"
+            },
+            {
+                "description": "Hyper-V Virtual Ethernet Adapter #2",
+                "ipaddress": "192.168.20.66",
+                "profile": "PublicProfile",
+                "status": "on"
+            },
+            {
+                "description": "Hyper-V Virtual Ethernet Adapter #2",
+                "ipaddress6": "fe80::87be:bf16:123e:45f6",
+                "profile": "PublicProfile",
+                "status": "on"
+            },
+            {
+                "profile": "StandardProfile",
+                "status": "on"
+            }
+        ],
+        "hardware": {
+            "chassis_type": "Notebook",
+            "defaultgateway": "192.168.20.1",
+            "dns": "192.168.1.201",
+            "lastloggeduser": "joao.machado",
+            "memory": 32452,
+            "name": "MIMOSP1HSJS04",
+            "uuid": "4C4C4544-0048-5310-804A-B1C04F533034",
+            "vmsystem": "Physical",
+            "winlang": "1046",
+            "winowner": "admin",
+            "winprodid": "00355-61299-92128-AAOEM",
+            "winprodkey": "G2WNW-4CMFQ-JX72V-72GF9-66P2T",
+            "workgroup": "mimostyle.local"
+        },
+        "inputs": [
+            {
+                "caption": "Aperfei\u00e7oado (101 ou 102 teclas)",
+                "description": "Teclado Padr\u00e3o PS\/2",
+                "layout": "00010416",
+                "name": "Aperfei\u00e7oado (101 ou 102 teclas)"
+            },
+            {
+                "caption": "Mouse compat\u00edvel com HID",
+                "description": "Mouse compat\u00edvel com HID",
+                "interface": "USB",
+                "manufacturer": "Microsoft",
+                "name": "Mouse compat\u00edvel com HID",
+                "pointingtype": "2"
+            }
+        ],
+        "local_groups": [
+            {
+                "id": "S-1-5-32-544",
+                "name": "Administradores"
+            },
+            {
+                "id": "S-1-5-32-578",
+                "name": "Administradores do Hyper-V"
+            },
+            {
+                "id": "S-1-5-32-546",
+                "name": "Convidados"
+            },
+            {
+                "id": "S-1-5-32-562",
+                "name": "Distributed COM - Usu\u00e1rios"
+            },
+            {
+                "id": "S-1-5-32-552",
+                "name": "Duplicador"
+            },
+            {
+                "id": "S-1-5-32-568",
+                "name": "IIS_IUSRS"
+            },
+            {
+                "id": "S-1-5-32-573",
+                "name": "Leitores de log de eventos"
+            },
+            {
+                "id": "S-1-5-32-569",
+                "name": "Operadores criptogr\u00e1ficos"
+            },
+            {
+                "id": "S-1-5-32-579",
+                "name": "Operadores de Assist\u00eancia a Controle de Acesso"
+            },
+            {
+                "id": "S-1-5-32-556",
+                "name": "Operadores de configura\u00e7\u00e3o de rede"
+            },
+            {
+                "id": "S-1-5-32-551",
+                "name": "Operadores de c\u00f3pia"
+            },
+            {
+                "id": "S-1-5-32-584",
+                "name": "Operadores de hardware do modo de usu\u00e1rio"
+            },
+            {
+                "id": "S-1-5-32-583",
+                "name": "Propriet\u00e1rios do Dispositivo"
+            },
+            {
+                "id": "S-1-5-32-581",
+                "name": "System Managed Accounts Group"
+            },
+            {
+                "id": "S-1-5-32-545",
+                "name": "Usu\u00e1rios"
+            },
+            {
+                "id": "S-1-5-32-547",
+                "name": "Usu\u00e1rios Avan\u00e7ados"
+            },
+            {
+                "id": "S-1-5-32-555",
+                "name": "Usu\u00e1rios da \u00e1rea de trabalho remota"
+            },
+            {
+                "id": "S-1-5-32-580",
+                "name": "Usu\u00e1rios de Gerenciamento Remoto"
+            },
+            {
+                "id": "S-1-5-32-559",
+                "name": "Usu\u00e1rios de log de desempenho"
+            },
+            {
+                "id": "S-1-5-32-558",
+                "name": "Usu\u00e1rios de monitor de desempenho"
+            },
+            {
+                "id": "S-1-5-32-585",
+                "name": "Usu\u00e1rios do\u00a0OpenSSH"
+            }
+        ],
+        "local_users": [
+            {
+                "id": "S-1-5-21-2656332229-3212171860-2025402741-1001",
+                "name": "admin"
+            },
+            {
+                "id": "S-1-5-21-2656332229-3212171860-2025402741-500",
+                "name": "Administrador"
+            }
+        ],
+        "memories": [
+            {
+                "capacity": 16384,
+                "caption": "DIMM 1",
+                "description": "SODIMM",
+                "model": "KF426S20IB\/16",
+                "numslots": 1,
+                "serialnumber": "E6BA157F",
+                "speed": "2667",
+                "type": "DDR4"
+            },
+            {
+                "capacity": 16384,
+                "caption": "DIMM 2",
+                "description": "SODIMM",
+                "model": "KF426S20IB\/16",
+                "numslots": 2,
+                "serialnumber": "23B9157F",
+                "speed": "2667",
+                "type": "DDR4"
+            }
+        ],
+        "monitors": [
+            {
+                "base64": "AP\/\/\/\/\/\/\/wAw5GQHAAAAAAAgAQSVIhN4AjjVl15ZjiccUFQAAAABAQEBAQEBAQEBAQEBAQEBLjaAoHA4H0AwIDUAWMIQAAAaWCuAoHA4H0AwIDUAWMIQAAAaAAAA\/gBNOTdZRoAxNTZXRkMKAAAAAAAAQTGZABAAAAoBCiAgAKcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+                "caption": "M97YF",
+                "description": "0\/2022",
+                "manufacturer": "LG Display",
+                "serial": "00000000"
+            },
+            {
+                "base64": "AP\/\/\/\/\/\/\/wAQrPFBQk5PMSEgAQOANR546vmVp1VUnCYPUFSlSwBxT4GAqcDRwAEBAQEBAQEBAjqAGHE4LUBYLEUADyghAAAeAAAA\/wBGODRRWk0zCiAgICAgAAAA\/ABERUxMIFMyNDIxSE4KAAAA\/QAwSx5TEgAKICAgICAgARoCAyvxT5AFBAMCBxYBBhESFRMUHyMJBweDAQAAZQMMABAAaBoAAAEBMEvmKkSAoHA4J0AwIDUADyghAAAaAR2AGHEcFiBYLCUADyghAACeAR0AclHQHiBuKFUADyghAAAejArQiiDgLRAQPpYADyghAAAYAAAAAAAAAAAAAAAArA==",
+                "caption": "DELL S2421HN",
+                "description": "33\/2022",
+                "manufacturer": "Dell Inc.",
+                "serial": "F84QZM3"
+            }
+        ],
+        "networks": [
+            {
+                "description": "Hyper-V Virtual Ethernet Adapter #2",
+                "ipaddress": "192.168.20.66",
+                "ipdhcp": "192.168.20.1",
+                "ipgateway": "192.168.20.1",
+                "ipmask": "255.255.255.0",
+                "ipsubnet": "192.168.20.0",
+                "mac": "F0:20:FF:B6:0E:4F",
+                "pnpdeviceid": "ROOT\\VMS_MP\\0000",
+                "speed": "1134",
+                "status": "up",
+                "type": "ethernet",
+                "virtualdev": true
+            },
+            {
+                "description": "Hyper-V Virtual Ethernet Adapter #2",
+                "ipaddress6": "fe80::87be:bf16:123e:45f6",
+                "ipmask6": "ffff:ffff:ffff:ffff::",
+                "ipsubnet6": "fe80::",
+                "mac": "F0:20:FF:B6:0E:4F",
+                "pnpdeviceid": "ROOT\\VMS_MP\\0000",
+                "speed": "1134",
+                "status": "up",
+                "type": "ethernet",
+                "virtualdev": true
+            },
+            {
+                "description": "Fortinet Virtual Ethernet Adapter (NDIS 6.30)",
+                "mac": "00:09:0F:FE:00:01",
+                "pnpdeviceid": "ROOT\\NET\\0000",
+                "speed": "100",
+                "status": "down",
+                "type": "ethernet",
+                "virtualdev": true
+            },
+            {
+                "description": "Fortinet SSL VPN Virtual Ethernet Adapter",
+                "pnpdeviceid": "ROOT\\NET\\0001",
+                "status": "down",
+                "type": "ethernet",
+                "virtualdev": true
+            },
+            {
+                "description": "Intel(R) Wi-Fi 6E AX211 160MHz",
+                "mac": "F0:20:FF:B6:0E:4F",
+                "pciid": "8086:51F1:4090:8086",
+                "pnpdeviceid": "PCI\\VEN_8086&DEV_51F1&SUBSYS_40908086&REV_01\\3&11583659&0&A3",
+                "speed": "1134",
+                "status": "down",
+                "type": "wifi",
+                "virtualdev": false
+            },
+            {
+                "description": "Microsoft Network Adapter Multiplexor Driver",
+                "mac": "F0:20:FF:B6:0E:4F",
+                "pnpdeviceid": "COMPOSITEBUS\\MS_IMPLAT_MP\\{0F8220D6-3F2E-4AD8-8110-9A9DA694E200}",
+                "speed": "1134",
+                "status": "down",
+                "type": "ethernet",
+                "virtualdev": false
+            },
+            {
+                "description": "Realtek PCIe GbE Family Controller",
+                "mac": "4C:D7:17:5A:A8:9E",
+                "pciid": "10EC:8168:0C1E:1028",
+                "pnpdeviceid": "PCI\\VEN_10EC&DEV_8168&SUBSYS_0C1E1028&REV_15\\01000000684CE00000",
+                "status": "down",
+                "type": "ethernet",
+                "virtualdev": false
+            }
+        ],
+        "operatingsystem": {
+            "arch": "64-bit",
+            "boot_time": "2026-01-23 11:51:51",
+            "dns_domain": "mimostyle.local",
+            "fqdn": "MIMOSP1HSJS04.mimostyle.local",
+            "full_name": "Microsoft Windows 11 Pro",
+            "install_date": "2025-10-22 08:13:04",
+            "kernel_name": "MSWin32",
+            "kernel_version": "10.0.26200",
+            "name": "Windows",
+            "service_pack": "26200.7623",
+            "timezone": {
+                "name": "America\/Sao_Paulo",
+                "offset": "-0300"
+            },
+            "version": "25H2"
+        },
+        "ports": [
+            {
+                "description": "PS\/2",
+                "name": "Keyboard",
+                "type": "Keyboard Port"
+            },
+            {
+                "description": "PS\/2",
+                "name": "Mouse",
+                "type": "Mouse Port"
+            },
+            {
+                "caption": "USB1",
+                "description": "Access Bus (USB)",
+                "name": "USB1",
+                "type": "USB"
+            },
+            {
+                "caption": "USB2",
+                "description": "Access Bus (USB)",
+                "name": "USB2",
+                "type": "USB"
+            },
+            {
+                "description": "Other",
+                "name": "J9A1 - TPM\/PORT 80",
+                "type": "Other"
+            },
+            {
+                "description": "Other",
+                "name": "J8E1 - SPI Program",
+                "type": "Other"
+            },
+            {
+                "description": "Other",
+                "name": "J5J1 - FP Header",
+                "type": "Other"
+            },
+            {
+                "description": "Other",
+                "name": "J1H2 - BATT A",
+                "type": "Other"
+            },
+            {
+                "description": "Other",
+                "name": "J2G1 - CPU Fan",
+                "type": "Other"
+            },
+            {
+                "description": "Other",
+                "name": "J4C1 - FAN PWR",
+                "type": "Other"
+            },
+            {
+                "caption": "Keyboard",
+                "description": "Keyboard",
+                "name": "Keyboard",
+                "type": "PS\/2"
+            },
+            {
+                "caption": "Mouse",
+                "description": "Mouse",
+                "name": "Mouse",
+                "type": "PS\/2"
+            },
+            {
+                "caption": "None",
+                "description": "None",
+                "name": "None",
+                "type": "Access.bus"
+            },
+            {
+                "caption": "None",
+                "description": "None",
+                "name": "None",
+                "type": "Access.bus"
+            },
+            {
+                "caption": "J9A1 - TPM\/PORT 80",
+                "description": "J9A1 - TPM\/PORT 80",
+                "name": "J9A1 - TPM\/PORT 80",
+                "type": "Unknown"
+            },
+            {
+                "caption": "J8E1 - SPI Program",
+                "description": "J8E1 - SPI Program",
+                "name": "J8E1 - SPI Program",
+                "type": "Unknown"
+            },
+            {
+                "caption": "J5J1 - FP Header",
+                "description": "J5J1 - FP Header",
+                "name": "J5J1 - FP Header",
+                "type": "Unknown"
+            },
+            {
+                "caption": "J1H2 - BATT A",
+                "description": "J1H2 - BATT A",
+                "name": "J1H2 - BATT A",
+                "type": "Unknown"
+            },
+            {
+                "caption": "J2G1 - CPU Fan",
+                "description": "J2G1 - CPU Fan",
+                "name": "J2G1 - CPU Fan",
+                "type": "Unknown"
+            },
+            {
+                "caption": "J4C1 - FAN PWR",
+                "description": "J4C1 - FAN PWR",
+                "name": "J4C1 - FAN PWR",
+                "type": "Unknown"
+            }
+        ],
+        "printers": [
+            {
+                "driver": "Microsoft Virtual Print Class Driver",
+                "name": "OneNote (Desktop) - Protegido",
+                "network": false,
+                "port": "Microsoft.Office.OneNoteVirtualPrinter_8wekyb3d8bbwe_onenote-psa:print-to-onenote_S-1-5-21-19789979-3601824110-941094169-2922",
+                "printprocessor": "winprint",
+                "resolution": "600x600",
+                "shared": false,
+                "status": "Idle"
+            },
+            {
+                "driver": "Send to Microsoft OneNote 16 Driver",
+                "name": "OneNote (Desktop)",
+                "network": false,
+                "port": "nul:",
+                "printprocessor": "winprint",
+                "resolution": "600x600",
+                "shared": false,
+                "status": "Idle"
+            },
+            {
+                "driver": "Microsoft Print To PDF",
+                "name": "Microsoft Print to PDF",
+                "network": false,
+                "port": "PORTPROMPT:",
+                "printprocessor": "winprint",
+                "resolution": "600x600",
+                "shared": false,
+                "status": "Idle"
+            },
+            {
+                "driver": "HP LaserJet Pro MFP 4101 4102 4103 4104 PCL-6 (V4)",
+                "name": "HPD56DD5 (HP LaserJet Pro MFP 4103)",
+                "network": false,
+                "port": "WSD-d172a9bd-b361-4614-8be1-748b0e3e5f41",
+                "printprocessor": "winprint",
+                "resolution": "600x600",
+                "shared": false,
+                "status": "Idle"
+            },
+            {
+                "driver": "HP Laser 408 PCL6",
+                "errstatus": "Other",
+                "name": "HP73AF6D",
+                "network": false,
+                "port": "WSD-aadd9be4-3ad8-4cf4-86e5-0594ff5313e9",
+                "printprocessor": "shi5mPC",
+                "resolution": "600x600",
+                "shared": false,
+                "status": "Other"
+            },
+            {
+                "comment": "HP LaserJet Pro MFP 4103 [D56DD5]",
+                "driver": "Microsoft IPP Class Driver",
+                "name": "HP LaserJet Pro MFP 4103 [D56DD5] (Fax)",
+                "network": false,
+                "port": "WSD-b1218f16-9191-43c0-97d3-dfda37c4b709",
+                "printprocessor": "winprint",
+                "resolution": "200x200",
+                "shared": false,
+                "status": "Idle"
+            },
+            {
+                "driver": "HP Laser 408 PCL6",
+                "name": "HP Laser 408 PCL6",
+                "network": false,
+                "port": "FILE:",
+                "printprocessor": "shi5mPC",
+                "resolution": "600x600",
+                "shared": false,
+                "sharename": "HP Laser 408 PCL6",
+                "status": "Idle"
+            },
+            {
+                "driver": "Kyocera ECOSYS M3655idn XPS",
+                "name": "ECOSYS M3655idn",
+                "network": false,
+                "port": "WSD-bd65c331-8bdf-466f-9dbd-f257849bae43",
+                "printprocessor": "winprint",
+                "resolution": "600x600",
+                "shared": false,
+                "status": "Idle"
+            },
+            {
+                "driver": "Microsoft IPP Class Driver",
+                "name": "Brother DCP-L5662DN Printer",
+                "network": false,
+                "port": "WSD-0dc85bf0-41ba-4acd-bff9-14822de898db",
+                "printprocessor": "winprint",
+                "resolution": "600x600",
+                "shared": false,
+                "status": "Idle"
+            }
+        ],
+        "remote_mgmt": [
+            {
+                "id": "1573232966",
+                "type": "anydesk"
+            },
+            {
+                "id": "1348534785",
+                "type": "teamviewer"
+            }
+        ],
+        "slots": [
+            {
+                "description": "PCI Express x16",
+                "designation": "0",
+                "name": "PCI-Express 0",
+                "status": "free"
+            },
+            {
+                "description": "PCI Express",
+                "designation": "1",
+                "name": "PCI-Express 1",
+                "status": "used"
+            },
+            {
+                "description": "PCI Express",
+                "designation": "2",
+                "name": "PCI-Express 2",
+                "status": "used"
+            },
+            {
+                "description": "PCI Express",
+                "designation": "3",
+                "name": "PCI-Express 3",
+                "status": "free"
+            },
+            {
+                "description": "PCI Express",
+                "designation": "4",
+                "name": "PCI-Express 4",
+                "status": "free"
+            },
+            {
+                "description": "PCI Express",
+                "designation": "5",
+                "name": "PCI-Express 5",
+                "status": "free"
+            },
+            {
+                "description": "PCI Express",
+                "designation": "6",
+                "name": "PCI-Express 6",
+                "status": "free"
+            },
+            {
+                "description": "Slot do Sistema",
+                "designation": "PCI-Express 0",
+                "name": "Slot do Sistema",
+                "status": "free"
+            },
+            {
+                "description": "Slot do Sistema",
+                "designation": "PCI-Express 1",
+                "name": "Slot do Sistema",
+                "status": "used"
+            },
+            {
+                "description": "Slot do Sistema",
+                "designation": "PCI-Express 2",
+                "name": "Slot do Sistema",
+                "status": "used"
+            },
+            {
+                "description": "Slot do Sistema",
+                "designation": "PCI-Express 3",
+                "name": "Slot do Sistema",
+                "status": "free"
+            },
+            {
+                "description": "Slot do Sistema",
+                "designation": "PCI-Express 4",
+                "name": "Slot do Sistema",
+                "status": "free"
+            },
+            {
+                "description": "Slot do Sistema",
+                "designation": "PCI-Express 5",
+                "name": "Slot do Sistema",
+                "status": "free"
+            },
+            {
+                "description": "Slot do Sistema",
+                "designation": "PCI-Express 6",
+                "name": "Slot do Sistema",
+                "status": "free"
+            }
+        ],
+        "softwares": [
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "7-Zip",
+                "install_date": "2025-10-22",
+                "name": "7-Zip 25.01 (x64)",
+                "publisher": "Igor Pavlov",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\7-Zip\\Uninstall.exe\"",
+                "version": "25.01"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "BlueStacks_nxt",
+                "install_date": "2025-10-22",
+                "name": "BlueStacks",
+                "publisher": "now.gg, Inc.",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\BlueStacks_nxt\\BlueStacksUninstaller.exe\" -tmp",
+                "version": "5.22.125.1001"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "Cisco Packet Tracer 9.0.0 64Bit_is1",
+                "helplink": "http:\/\/cisco.netacad.net",
+                "install_date": "2025-10-22",
+                "name": "Cisco Packet Tracer 9.0.0 64Bit",
+                "publisher": "Cisco Systems, Inc.",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\Cisco Packet Tracer 9.0.0\\unins000.exe\"",
+                "url_info_about": "http:\/\/cisco.netacad.net",
+                "version": "9.0.0.810",
+                "version_major": "9",
+                "version_minor": "0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "DBeaver",
+                "install_date": "2025-12-22",
+                "name": "DBeaver 25.3.1",
+                "publisher": "DBeaver Corp",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\DBeaver\\Uninstall.exe\" \/allusers",
+                "version": "25.3.1"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "O365BusinessRetail - pt-br",
+                "install_date": "2026-01-02",
+                "name": "Microsoft 365 Apps para Pequenos e M\u00e9dios neg\u00f3cios - pt-br",
+                "no_remove": false,
+                "publisher": "Microsoft Corporation",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe\" scenario=install scenariosubtype=ARP sourcetype=None productstoremove=O365BusinessRetail.16_pt-br_x-none culture=pt-br version.16=16.0",
+                "version": "16.0.19426.20218"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "OneDriveSetup.exe",
+                "helplink": "https:\/\/go.microsoft.com\/fwlink\/?LinkID=215117",
+                "install_date": "2026-01-19",
+                "name": "Microsoft OneDrive",
+                "publisher": "Microsoft Corporation",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\Microsoft OneDrive\\25.238.1204.0001\\OneDriveSetup.exe\"  \/uninstall  \/allusers ",
+                "version": "25.238.1204.0001"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "TeamViewer",
+                "helplink": "https:\/\/www.teamviewer.com",
+                "install_date": "2025-12-22",
+                "name": "TeamViewer",
+                "publisher": "TeamViewer",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\TeamViewer\\uninstall.exe\"",
+                "version": "15.73.5"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "mstsc-4b0a31aa-df6a-4307-9b47-d5cc50009643",
+                "install_date": "2025-10-22",
+                "name": "mstsc-4b0a31aa-df6a-4307-9b47-d5cc50009643",
+                "publisher": "Microsoft Corporation",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Windows\\System32\\mstsc.exe\" \/uninstall"
+            },
+            {
+                "arch": "x86_64",
+                "comments": "Dell SupportAssist keeps your PC up to date and running at its best with recommended software and driver updates. It also helps resolve issues quickly by detecting common problems and sending issue details to Dell Technical Support agents on your behalf.",
+                "from": "registry",
+                "guid": "{00B9D238-5A72-4BD9-B2DC-0144D8DBD5C8}",
+                "helplink": "https:\/\/www.dell.com\/support\/contents\/en-us\/category\/product-support\/self-support-knowledgebase\/software-and-downloads\/support-assist",
+                "install_date": "2025-12-07",
+                "name": "Dell SupportAssist",
+                "publisher": "Dell Inc.",
+                "system_category": "application",
+                "uninstall_string": "MsiExec.exe \/X{00B9D238-5A72-4BD9-B2DC-0144D8DBD5C8}",
+                "url_info_about": "https:\/\/www.dell.com\/support\/incidents-online",
+                "version": "4.10.6.48716"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{09F9624B-67EF-49CE-BF9C-E83612CB5C09}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 pip Bootstrap (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{09F9624B-67EF-49CE-BF9C-E83612CB5C09}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{15C7B361-A0B2-4E79-93E0-868B5000BA3F}",
+                "install_date": "2025-10-22",
+                "name": "FortiClient VPN",
+                "publisher": "Fortinet Technologies Inc",
+                "system_category": "application",
+                "uninstall_string": "MsiExec.exe \/I{15C7B361-A0B2-4E79-93E0-868B5000BA3F}",
+                "version": "7.4.3.1790"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{1917ED42-3CBC-4BD0-8CA6-65086B1F2073}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Core Interpreter (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{1917ED42-3CBC-4BD0-8CA6-65086B1F2073}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{20E60725-16C8-4FB9-8BC2-AF92C5F8D06D}_is1",
+                "install_date": "2025-12-03",
+                "name": "Warsaw 2.50.1.6 64 bits",
+                "publisher": "Topaz",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\Topaz OFD\\Warsaw\\unins000.exe\"",
+                "url_info_about": "https:\/\/www.topaz.com.br\/ofd\/",
+                "version": "2.50.1.6",
+                "version_major": "2",
+                "version_minor": "50"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{24108C9C-D220-4C31-B9EC-D4DC341CDA20}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Add to Path (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{24108C9C-D220-4C31-B9EC-D4DC341CDA20}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{278F90FE-454B-4B03-BF39-DAD88CA7C8C7}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Standard Library (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{278F90FE-454B-4B03-BF39-DAD88CA7C8C7}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{2909C173-5081-420D-8EB4-E0662486CB5C}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Test Suite (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{2909C173-5081-420D-8EB4-E0662486CB5C}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{59CED48F-EBFE-480C-8A38-FC079C2BEC0F}",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.40.33810",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{59CED48F-EBFE-480C-8A38-FC079C2BEC0F}",
+                "version": "14.40.33810"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{69A17DA9-300A-49B9-97F1-1EB7424570DE}",
+                "install_date": "2025-10-30",
+                "name": "Microsoft .NET Host FX Resolver - 8.0.19 (x64)",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/X{69A17DA9-300A-49B9-97F1-1EB7424570DE}",
+                "version": "64.76.37566"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{6EBF5DC4-FA0B-4692-A954-E7470146943D}",
+                "install_date": "2025-10-30",
+                "name": "Dell SupportAssist OS Recovery Plugin for Dell Update",
+                "publisher": "Dell Inc.",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{6EBF5DC4-FA0B-4692-A954-E7470146943D}",
+                "version": "5.5.14.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{76986169-B3BA-4775-9E00-A956483D2A0A}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Tcl\/Tk Support (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{76986169-B3BA-4775-9E00-A956483D2A0A}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{8D2370FA-EDB6-4274-89BB-7C1ED98EB8EA}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Documentation (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{8D2370FA-EDB6-4274-89BB-7C1ED98EB8EA}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{90160000-008C-0000-1000-0000000FF1CE}",
+                "install_date": "2026-01-02",
+                "name": "Office 16 Click-to-Run Extensibility Component",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/X{90160000-008C-0000-1000-0000000FF1CE}",
+                "version": "16.0.19426.20170"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{90160000-008C-0416-1000-0000000FF1CE}",
+                "install_date": "2026-01-02",
+                "name": "Office 16 Click-to-Run Localization Component",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/X{90160000-008C-0416-1000-0000000FF1CE}",
+                "version": "16.0.19426.20170"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{97D79CEB-93FC-43E9-8F60-238C0CBC0FC4}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Development Libraries (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{97D79CEB-93FC-43E9-8F60-238C0CBC0FC4}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "comments": "GLPI Agent 1.15",
+                "from": "registry",
+                "guid": "{A249D82A-6BF3-1014-8291-EC831F1C4D64}",
+                "helplink": "https:\/\/glpi-project.org\/discussions\/",
+                "install_date": "2026-01-23",
+                "name": "GLPI Agent 1.15",
+                "publisher": "Teclib'",
+                "system_category": "application",
+                "uninstall_string": "MsiExec.exe \/I{A249D82A-6BF3-1014-8291-EC831F1C4D64}",
+                "url_info_about": "https:\/\/glpi-project.org\/",
+                "version": "1.15"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{A6EA542C-884C-4FE7-89E4-8C28E14B601C}",
+                "install_date": "2025-10-30",
+                "name": "Microsoft Windows Desktop Runtime - 8.0.19 (x64)",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/X{A6EA542C-884C-4FE7-89E4-8C28E14B601C}",
+                "version": "64.76.37602"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{A7AB73A3-CB10-4AA5-9D38-6AEFFBDE4C91}",
+                "install_date": "2025-11-21",
+                "name": "Microsoft Teams Meeting Add-in for Microsoft Office",
+                "publisher": "Microsoft",
+                "system_category": "application",
+                "uninstall_string": "MsiExec.exe \/I{A7AB73A3-CB10-4AA5-9D38-6AEFFBDE4C91}",
+                "version": "1.25.28902"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{B84443A1-BE1B-4C5E-B834-E12133604B12}",
+                "install_date": "2025-10-30",
+                "name": "Microsoft .NET Host - 8.0.19 (x64)",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/X{B84443A1-BE1B-4C5E-B834-E12133604B12}",
+                "version": "64.76.37566"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{B8B3BB4A-A10D-4F51-91B7-A64FFAC31EA7}",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.40.33810",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{B8B3BB4A-A10D-4F51-91B7-A64FFAC31EA7}",
+                "version": "14.40.33810"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{B9F7A454-0CCD-410C-A3E0-D1AAC300F150}",
+                "install_date": "2025-10-30",
+                "name": "Microsoft .NET Runtime - 8.0.19 (x64)",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/X{B9F7A454-0CCD-410C-A3E0-D1AAC300F150}",
+                "version": "64.76.37566"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{EF2D8685-FC92-426F-9D09-B1845641D49D}",
+                "install_date": "2025-12-03",
+                "name": "Python 3.14.1 Executables (64-bit)",
+                "publisher": "Python Software Foundation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{EF2D8685-FC92-426F-9D09-B1845641D49D}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "guid": "{F7D1BB92-793C-459B-A5A8-B76E6990E2D7}",
+                "install_date": "2025-10-30",
+                "name": "Intel\u00ae Software Installer",
+                "no_remove": true,
+                "publisher": "Intel Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "\"C:\\ProgramData\\Package Cache\\{F7D1BB92-793C-459B-A5A8-B76E6990E2D7}\\WirelessSetup.exe\"  \/uninstall",
+                "version": "23.150.0.4"
+            },
+            {
+                "arch": "x86_64",
+                "from": "registry",
+                "install_date": "2026-01-02",
+                "name": "Internet Explorer (64bit)",
+                "publisher": "Microsoft Corporation",
+                "version": "11.1882.26100.0"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "AnyDesk",
+                "helplink": "https:\/\/help.anydesk.com\/",
+                "install_date": "2026-01-23",
+                "name": "AnyDesk",
+                "publisher": "AnyDesk Software GmbH",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files (x86)\\AnyDesk\\AnyDesk.exe\" --uninstall",
+                "version": "ad 9.0.10"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "FaleWEB_is1",
+                "helplink": "http:\/\/www.digitro.com.br",
+                "install_date": "2025-11-26",
+                "name": "FaleWEB",
+                "publisher": "D\u00edgitro Tecnologia",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files (x86)\\Digitro Tecnologia\\FaleWEB\\unins000.exe\"",
+                "url_info_about": "http:\/\/www.digitro.com.br"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "Google Chrome",
+                "install_date": "2026-01-22",
+                "name": "Google Chrome",
+                "publisher": "Google LLC",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files\\Google\\Chrome\\Application\\144.0.7559.60\\Installer\\setup.exe\" --uninstall --channel=stable --system-level --verbose-logging",
+                "version": "144.0.7559.60"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "HP Laser 408",
+                "install_date": "2025-12-23",
+                "name": "HP Laser 408",
+                "publisher": "HP Inc.",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files (x86)\\Hewlett-Packard\\HP Laser 408\\Setup\\Setup.exe\" \/R",
+                "version": "1.07 (27\/01\/2022)"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "Microsoft Edge",
+                "install_date": "2026-01-19",
+                "name": "Microsoft Edge",
+                "no_remove": true,
+                "publisher": "Microsoft Corporation",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\144.0.3719.82\\Installer\\setup.exe\" --uninstall --msedge --channel=stable --system-level --verbose-logging",
+                "version": "144.0.3719.82"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "Microsoft Edge Update",
+                "install_date": "2025-12-22",
+                "name": "Microsoft Edge Update",
+                "no_remove": true,
+                "system_category": "application",
+                "version": "1.3.215.9"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "Microsoft EdgeWebView",
+                "install_date": "2026-01-21",
+                "name": "Microsoft Edge WebView2 Runtime",
+                "no_remove": true,
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\144.0.3719.82\\Installer\\setup.exe\" --uninstall --msedgewebview --system-level --verbose-logging",
+                "version": "144.0.3719.82"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "Tracer",
+                "install_date": "2025-12-22",
+                "name": "Statement Tracer for Oracle",
+                "publisher": "Above Software",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\Program Files (x86)\\Statement Tracer for Oracle\\Uninstall.exe\" \"C:\\Program Files (x86)\\Statement Tracer for Oracle\\install.log\"",
+                "version": "1.5"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{00000001-A69A-4C0A-9471-EA98426D7EE5}",
+                "install_date": "2025-12-12",
+                "name": "Kaspersky Endpoint Security for Windows",
+                "system_category": "system_component",
+                "version": "11.23.8.637"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{0C3457A0-3DCE-4A33-BEF0-9B528C557771}",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.40.33810",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{0C3457A0-3DCE-4A33-BEF0-9B528C557771}",
+                "version": "14.40.33810"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{1A32552C-B53F-4175-8B90-02717775B8A6}_is1",
+                "helplink": "http:\/\/eduardolegatti.blogspot.com",
+                "install_date": "2025-12-31",
+                "name": "Oracle Instant Client 11g (11.1.0.7)",
+                "publisher": "http:\/\/eduardolegatti.blogspot.com",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\instantclient\\unins000.exe\"",
+                "url_info_about": "http:\/\/eduardolegatti.blogspot.com"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{47109d57-d746-4f8b-9618-ed6a17cc922b}",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.40.33810",
+                "publisher": "Microsoft Corporation",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\ProgramData\\Package Cache\\{47109d57-d746-4f8b-9618-ed6a17cc922b}\\VC_redist.x86.exe\"  \/uninstall",
+                "version": "14.40.33810.0"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{5EA6C998-D5AC-4ED9-89C3-9F25B17CCD3D}",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.40.33810",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system_component",
+                "uninstall_string": "MsiExec.exe \/I{5EA6C998-D5AC-4ED9-89C3-9F25B17CCD3D}",
+                "version": "14.40.33810"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{5af95fd8-a22e-458f-acee-c61bd787178e}",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.40.33810",
+                "publisher": "Microsoft Corporation",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\ProgramData\\Package Cache\\{5af95fd8-a22e-458f-acee-c61bd787178e}\\VC_redist.x64.exe\"  \/uninstall",
+                "version": "14.40.33810.0"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{6b2575e2-0248-44c3-93f3-2eba040331ed}",
+                "install_date": "2025-10-30",
+                "name": "Microsoft Windows Desktop Runtime - 8.0.19 (x64)",
+                "publisher": "Microsoft Corporation",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\ProgramData\\Package Cache\\{6b2575e2-0248-44c3-93f3-2eba040331ed}\\windowsdesktop-runtime-8.0.19-win-x64.exe\"  \/uninstall",
+                "url_info_about": "https:\/\/dot.net\/core",
+                "version": "8.0.19.35118"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{B865A393-5B70-448A-8DA9-306F3FA80125}",
+                "install_date": "2025-12-03",
+                "name": "Python Launcher",
+                "publisher": "Python Software Foundation",
+                "system_category": "application",
+                "uninstall_string": "MsiExec.exe \/X{B865A393-5B70-448A-8DA9-306F3FA80125}",
+                "version": "3.14.1150.0"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{E5DE1BD6-A69A-4C0A-9471-EA98426D7EE5}",
+                "helplink": "https:\/\/click.kaspersky.com\/?hl=pt-BR&link=support&pid=kes&version=21.23.8.637",
+                "install_date": "2025-12-10",
+                "name": "Kaspersky\u00a0Endpoint\u00a0Security for Windows",
+                "no_remove": true,
+                "publisher": "AO Kaspersky Lab",
+                "system_category": "application",
+                "uninstall_string": "msiexec.exe \/x {E5DE1BD6-A69A-4C0A-9471-EA98426D7EE5}",
+                "url_info_about": "https:\/\/click.kaspersky.com\/?hl=pt-BR&link=company_account&pid=kes&version=21.23.8.637",
+                "version": "12.11.0.637"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "guid": "{d0ab664c-e704-4396-b9bc-ad1a7327731f}",
+                "install_date": "2025-12-07",
+                "name": "Dell SupportAssist OS Recovery Plugin for Dell Update",
+                "publisher": "Dell Inc.",
+                "system_category": "application",
+                "uninstall_string": "\"C:\\ProgramData\\Package Cache\\{d0ab664c-e704-4396-b9bc-ad1a7327731f}\\DellUpdateSupportAssistPlugin.exe\"  \/uninstall",
+                "version": "5.5.14.0"
+            },
+            {
+                "arch": "i586",
+                "from": "registry",
+                "install_date": "2026-01-02",
+                "name": "Internet Explorer",
+                "publisher": "Microsoft Corporation",
+                "version": "11.1882.26100.0"
+            },
+            {
+                "arch": "x86_64",
+                "comments": "Update",
+                "from": "WMI",
+                "install_date": "2025-11-12",
+                "name": "KB5067931",
+                "release_type": "Update",
+                "system_category": "update"
+            },
+            {
+                "arch": "x86_64",
+                "comments": "Update",
+                "from": "WMI",
+                "install_date": "2025-10-24",
+                "name": "KB5054156",
+                "release_type": "Update",
+                "system_category": "update"
+            },
+            {
+                "arch": "x86_64",
+                "comments": "Security Update",
+                "from": "WMI",
+                "install_date": "2026-01-14",
+                "name": "KB5074109",
+                "release_type": "Security Update",
+                "system_category": "security_update"
+            },
+            {
+                "arch": "x86_64",
+                "comments": "Update",
+                "from": "WMI",
+                "install_date": "2025-12-10",
+                "name": "KB5071142",
+                "release_type": "Update",
+                "system_category": "update"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.FilePicker_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "1527c705-839a-4832-9118-54d4Bd6a0c89",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.19640.1000"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.FileExplorer_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Explorador de arquivos",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.AppResolverUX_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Resolvedor de Apps",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.19640.1000"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.AddSuggestedFoldersToLibraryDialog_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Caixa de di\u00e1logo Adicionar Sugest\u00f5es de Pasta",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.AAD.BrokerPlugin_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Conta corporativa ou de estudante",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.19580.1000.2"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.AccountsControl_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Email e contas",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.AsyncTextService_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "AsyncTextService",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.BioEnrollment_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Configura\u00e7\u00e3o do Windows Hello",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.19587.1000"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\microsoft.creddialoghost_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Di\u00e1logo de Credencial",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.19595.1001"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.ECApp_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Controle com os Olhos",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.4061"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2026-01-14",
+                "name": "Tela de Bloqueio padr\u00e3o do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.4202"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Cliente do Microsoft Edge DevTools",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.MicrosoftEdgeDevToolsClient_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Cliente do Microsoft Edge DevTools",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.25128.1000.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft.UI.Xaml",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.UI.Xaml.CBS_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft UI Xaml CBS",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "9.2504.3002.0"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Visualizador Web de Aplicativo da \u00c1rea de Trabalho",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Win32WebViewHost_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Visualizador Web de Aplicativo da \u00c1rea de Trabalho",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.AppRep.ChxApp_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Windows Defender SmartScreen",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.25128.1000.0"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Inicia o aplicativo de bloqueio de tela acima quando um usu\u00e1rio de acesso atribu\u00eddo faz logon",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.AssignedAccessLockApp_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Aplicativo Bloqueio de Tela de Acesso Atribu\u00eddo",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.25128.1000.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows AugLoop CBS",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.AugLoop.CBS_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Windows AugLoop CBS",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1.1126.2131.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.CapturePicker_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "CapturePicker",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.19580.1000"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.CloudExperienceHost_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Sua conta",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Conte\u00fado da Microsoft",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "comments": "In\u00edcio do Narrador",
+                "folder": "C:\\Windows\\SystemApps\\microsoft.windows.narratorquickstart_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Narrador",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\ParentalControls_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Family Safety",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.25128.1000.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.PeopleExperienceHost_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Experi\u00eancia do Windows Shell",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.PinningConfirmationDialog_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "PinningConfirmationDialog",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.25140.1001.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.PrintQueueActionCenter_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Fila de impress\u00e3o",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1.0.2.0"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Fazer um Teste",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.SecureAssessmentBrowser_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Fazer um Teste",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Windows StartMenuExperienceHost",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.4768"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.XGpuEjectDialog_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Remover Dispositivo com Seguran\u00e7a",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime CBS (6000.690.32.100 x64)",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.WindowsAppRuntime.CBS_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2024-04-01",
+                "name": "Microsoft WindowsAppRuntime CBS 1.6",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "5001.373.1736.100"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.XboxGameCallableUI_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Xbox Game UI",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.25128.1000.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.FileExp_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Pacote de Experi\u00eancia de Recursos do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.4.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.Photon_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Pacote de Experi\u00eancia de Recursos do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.10.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\MicrosoftWindows.UndockedDevKit_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "UDK Package",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.1"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Caixa de Di\u00e1logo de Visualiza\u00e7\u00e3o de C\u00f3digo de Barras do Windows",
+                "folder": "C:\\Windows\\SystemApps\\Windows.CBSPreview_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Visualiza\u00e7\u00e3o de C\u00f3digo de Barras do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.19580.1000"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Altere configura\u00e7\u00f5es e personalize como voc\u00ea usa o computador.",
+                "folder": "C:\\Windows\\ImmersiveControlPanel",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Configura\u00e7\u00f5es",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.8.1000"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Impress\u00e3o do Windows",
+                "folder": "C:\\Windows\\SystemApps\\Windows.PrintDialog_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Impress\u00e3o do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "6.2.3.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft .Net Native Runtime Package 2.2",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft .Net Native Runtime Package 2.2",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.2.28604.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft .Net Native Framework Package 2.2",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft .Net Native Framework Package 2.2",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.2.29512.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft.UI.Xaml",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.UI.Xaml.2.8_8.2310.30001.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2024-04-01",
+                "name": "Microsoft UI Xaml 2.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "8.2310.30001.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Visual C++ 2015 UWP Runtime support for native applications",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00_14.0.33519.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2015 UWP Runtime Package",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "14.0.33519.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Visual C++ 2015 UWP Desktop Runtime support for native applications",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2015 UWP Desktop Runtime Package",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "14.0.33728.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WebMediaExtensions_2.1.20.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Extens\u00f5es de M\u00eddia da Web",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.1.20.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "P\u00e1gina Inicial de Desenvolvimento",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.DevHome_0.1700.597.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "P\u00e1gina Inicial de Desenvolvimento",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "0.1700.597.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.XboxSpeechToTextOverlay_1.111.30001.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Game Speech Window",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.111.30001.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.QuickAssist_2.0.35.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Assist\u00eancia R\u00e1pida",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "2.0.35.0"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Microsoft Edge Browser",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftEdge.Stable_141.0.3537.92_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Edge",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "141.0.3537.92"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Edge.GameAssist_1.0.3590.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Assist\u00eancia de Jogos do Microsoft Edge",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "1.0.3590.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Visual C++ 2015 UWP Runtime support for native applications",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00_14.0.33519.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2015 UWP Runtime Package",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "14.0.33519.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Visual C++ 2015 UWP Desktop Runtime support for native applications",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Visual C++ 2015 UWP Desktop Runtime Package",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "14.0.33728.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Windows App Runtime 1.7 (7000.652.1806.0 x86 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.652.1806.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "WindowsAppRuntime.1.7",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "7000.652.1806.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime 1.7 (7000.652.1806.0 x64 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.652.1806.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "WindowsAppRuntime.1.7",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "7000.652.1806.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime 1.6 (6000.519.329.0 x64 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.6_6000.519.329.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "WindowsAppRuntime.1.6",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "6000.519.329.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft.UI.Xaml",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.UI.Xaml.2.8_8.2501.31001.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft UI Xaml 2.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "8.2501.31001.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime 1.5 (5001.373.1736.0 x64 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.5_5001.373.1736.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "WindowsAppRuntime.1.5",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "5001.373.1736.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Windows App Runtime 1.5 (5001.373.1736.0 x86 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.5_5001.373.1736.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "WindowsAppRuntime.1.5",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "5001.373.1736.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Windows App Runtime 1.6 (6000.519.329.0 x86 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.6_6000.519.329.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "WindowsAppRuntime.1.6",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "6000.519.329.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft.UI.Xaml",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.UI.Xaml.2.8_8.2501.31001.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft UI Xaml 2.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "8.2501.31001.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft .Net Native Runtime Package 2.2",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft .Net Native Runtime Package 2.2",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.2.28604.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft .Net Native Framework Package 2.2",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft .Net Native Framework Package 2.2",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.2.29512.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Seguran\u00e7a do Windows",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.SecHealthUI_1000.29429.1000.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Seguran\u00e7a do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1000.29429.1000.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Engagement Framework",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Services.Store.Engagement_10.0.23012.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Engagement Framework",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "10.0.23012.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Engagement Framework",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Services.Store.Engagement_10.0.23012.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Microsoft Engagement Framework",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "10.0.23012.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Xbox.TCUI_1.24.10001.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Xbox TCUI",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.24.10001.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Widgets Platform Runtime",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.6.14.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.BingWeather_4.54.63029.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "MSN Clima",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "4.54.63029.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Program Files\\WindowsApps\\mimoimportacaoexportacao.milldesk.com-95F2BDFA_1.0.0.0_neutral__wsaha1cbrs30a",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "mimoimportacaoexportacao.milldesk.com",
+                "publisher": "mimoimportacaoexportacao.milldesk.com",
+                "system_category": "none",
+                "version": "1.0.0.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Office.OneNoteVirtualPrinter_1.0.0.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "OneNote Virtual Printer",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "1.0.0.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.BingNews_4.55.62231.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-22",
+                "name": "Not\u00edcias",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "4.55.62231.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.BingSearch_1.1.40.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-23",
+                "name": "Microsoft Bing",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.1.40.0"
+            },
+            {
+                "arch": "neutral",
+                "comments": "Microsoft Edge Browser",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftEdge.Stable_141.0.3537.99_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-27",
+                "name": "Microsoft Edge",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "141.0.3537.99"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.MPEG2VideoExtension_1.2.13.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-27",
+                "name": "Extens\u00e3o de V\u00eddeo MPEG-2",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.2.13.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.RawImageExtension_2.5.7.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-27",
+                "name": "Raw Image Extension",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.5.7.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.XboxIdentityProvider_12.130.16001.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-10-28",
+                "name": "Xbox Identity Provider",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "12.130.16001.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\aimgr_0.20.29.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-03",
+                "name": "Local AI Manager for Microsoft 365",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "0.20.29.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.M365Companions_2.2510.22000.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-04",
+                "name": "Microsoft 365 companion apps",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "2.2510.22000.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftStickyNotes_6.1.4.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-05",
+                "name": "Notas Autoadesivas da Microsoft",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "6.1.4.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAlarms_11.2510.4.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-06",
+                "name": "Rel\u00f3gio do\u00a0Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "11.2510.4.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.ApplicationCompatibilityEnhancements_1.2511.9.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-08",
+                "name": "Aprimoramentos de Compatibilidade de Aplicativos do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.2511.9.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Windows App Runtime 1.7 (7000.676.1651.0 x86 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.676.1651.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-12",
+                "name": "WindowsAppRuntime.1.7",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "7000.676.1651.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime 1.7 (7000.676.1651.0 x64 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.676.1651.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-13",
+                "name": "WindowsAppRuntime.1.7",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "7000.676.1651.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime 1.8 (8000.675.1142.0 x64 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.675.1142.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-12",
+                "name": "WindowsAppRuntime.1.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "8000.675.1142.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Windows App Runtime 1.8 (8000.675.1142.0 x86 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.675.1142.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-12",
+                "name": "WindowsAppRuntime.1.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "8000.675.1142.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime CBS (8000.625.330.100 x64)",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.WindowsAppRuntime.vNext.CBS_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-12",
+                "name": "Microsoft WindowsAppRuntime CBS 1.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "8000.625.330.100"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime CBS (8000.625.330.100 x64)",
+                "folder": "C:\\Windows\\SystemApps\\SxS\\MicrosoftWindows.54792954.Filons_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-09-15",
+                "name": "Microsoft WindowsAppRuntime CBS 1.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.7171.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.Core_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-11-12",
+                "name": "Pacote de Experi\u00eancia de Recursos do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.81.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.AVCEncoderVideoExtension_1.1.21.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-17",
+                "name": "Extens\u00e3o de V\u00eddeo do Codificador AVC",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.1.21.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.OfficePushNotificationUtility_16.0.19328.20244_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-21",
+                "name": "OfficePushNotificationsUtility",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "16.0.19328.20244"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Office.ActionsServer_16.0.19328.20244_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-21",
+                "name": "Microsoft Office ActionsServer",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "16.0.19328.20244"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\A97ECD55.KYOCERAPrintCenter_4.5.10926.0_x64__kqmhh0ktdt7dg",
+                "from": "uwp",
+                "install_date": "2025-11-24",
+                "name": "KYOCERA Print Center",
+                "publisher": "KYOCERA Document Solutions Inc",
+                "system_category": "store",
+                "version": "4.5.10926.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.XboxGamingOverlay_7.325.11061.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-25",
+                "name": "Game Bar",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "7.325.11061.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_525.31002.150.0_x64__cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-11-25",
+                "name": "Windows Web Experience Pack",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "525.31002.150.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.HEVCVideoExtension_2.4.39.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-27",
+                "name": "Extens\u00f5es de V\u00eddeo HEVC do Fabricante do Dispositivo",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.4.39.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.AV1VideoExtension_2.0.6.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-28",
+                "name": "AV1 Video Extension",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2.0.6.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WebpImageExtension_1.2.14.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-28",
+                "name": "Extens\u00e3o de Imagem WebP",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.2.14.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.HEIFImageExtension_1.2.28.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-11-28",
+                "name": "Extens\u00e3o da\u00a0Imagem HEIF",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.2.28.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.VP9VideoExtensions_1.2.12.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-04",
+                "name": "Extens\u00f5es de V\u00eddeo VP9",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.2.12.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsSoundRecorder_1.1.47.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-04",
+                "name": "Gravador de Som do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.1.47.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsCamera_2025.2510.2.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-04",
+                "name": "C\u00e2mera do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2025.2510.2.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\aimgr_0.20.34.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-02",
+                "name": "Local AI Manager for Microsoft 365",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "0.20.34.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Dell.SupportAssistforPCs_4.10.6.0_x64__18ctm2993j0dg",
+                "from": "uwp",
+                "install_date": "2025-12-07",
+                "name": "Dell SupportAssist",
+                "publisher": "Dell Inc",
+                "system_category": "developer",
+                "version": "4.10.6.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsCalculator_11.2508.4.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "Calculadora Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "11.2508.4.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.ScreenSketch_11.2510.31.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "Ferramenta de Captura",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "11.2510.31.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.OOBENetworkCaptivePortal_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "Fluxo do Portal Cativo",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26495.1000"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.Windows.OOBENetworkConnectionFlow_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "Sem Conex\u00e3o de Rede",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26495.1000"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-12-30",
+                "name": "Experi\u00eancia do Windows Shell",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "10.0.26100.7462"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime CBS (6000.690.32.100 x64)",
+                "folder": "C:\\Windows\\SystemApps\\Microsoft.WindowsAppRuntime.CBS_8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "Microsoft WindowsAppRuntime CBS 1.6",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "6000.690.32.100"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "Pacote de Experi\u00eancia de Recursos do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.275.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.OOBE_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "Pacote de Experi\u00eancia de Recursos do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.28.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Kaspersky.ShellEx23_1.0.0.12_x64__78azx59njhjpr",
+                "from": "uwp",
+                "install_date": "2025-12-12",
+                "name": "ShellEx Package",
+                "publisher": "ShellEx Package",
+                "system_category": "developer",
+                "version": "1.0.0.12"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.GetHelp_10.2409.33293.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-16",
+                "name": "Obter Ajuda",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "10.2409.33293.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\MicrosoftWindows.CrossDevice_0.25112.60.0_x64__cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2025-12-19",
+                "name": "Host de Experi\u00eancia entre Dispositivos",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "0.25112.60.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2025.11120.5001.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-19",
+                "name": "Fotos Microsoft",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2025.11120.5001.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_0.25112.36.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-19",
+                "name": "Vincular ao Celular",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "0.25112.36.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.23.13503.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-22",
+                "name": "Terminal do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.23.13503.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.OfficePushNotificationUtility_16.0.19426.20218_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-02",
+                "name": "OfficePushNotificationsUtility",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "16.0.19426.20218"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Office.ActionsServer_16.0.19426.20218_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-02",
+                "name": "Microsoft Office ActionsServer",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "16.0.19426.20218"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsFeedbackHub_1.2512.16303.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2025-12-29",
+                "name": "Hub de Coment\u00e1rios",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.2512.16303.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Intel\u00ae Graphics Software",
+                "folder": "C:\\Program Files\\WindowsApps\\AppUp.IntelArcSoftware_25.44.2010.0_x64__8j3eq9eme6ctt",
+                "from": "uwp",
+                "install_date": "2026-01-02",
+                "name": "Intel\u00ae Graphics Software",
+                "publisher": "INTEL CORP",
+                "system_category": "store",
+                "version": "25.44.2010.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePackpt-BR_26100.167.240.0_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-05",
+                "name": "Pacote de Experi\u00eancia Local em Portugu\u00eas (Brasil)",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "26100.167.240.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Paint_11.2511.291.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-06",
+                "name": "Paint",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "11.2511.291.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.ZuneMusic_11.2511.5.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-06",
+                "name": "Reprodutor Multim\u00eddia do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "11.2511.5.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\C2258428.Brother.PrintSupportApp_2.2.1.0_x64__m06mxaavvcjkt",
+                "from": "uwp",
+                "install_date": "2026-01-08",
+                "name": "Brother Print Support App",
+                "publisher": "Brother Industries Ltd.",
+                "system_category": "store",
+                "version": "2.2.1.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.StorePurchaseApp_22511.1401.3.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-13",
+                "name": "Host de Experi\u00eancia na Store",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "22511.1401.3.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_22511.1401.6.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-13",
+                "name": "Microsoft Store",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "22511.1401.6.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Windows\\SystemApps\\SxS\\MicrosoftWindows.57242383.Tasbar_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2026-01-14",
+                "name": "Pacote de Experi\u00eancia de Recursos do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.7623.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy",
+                "from": "uwp",
+                "install_date": "2026-01-14",
+                "name": "MicrosoftWindows.Client.CoreAI",
+                "publisher": "Microsoft Corporation",
+                "system_category": "system",
+                "version": "1000.26100.7623.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime 1.8 (8000.731.1532.0 x64 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.731.1532.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-15",
+                "name": "WindowsAppRuntime.1.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "8000.731.1532.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Windows App Runtime 1.8 (8000.731.1532.0 x86 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.731.1532.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-15",
+                "name": "WindowsAppRuntime.1.8",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "8000.731.1532.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.Todos_0.153.5851.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-14",
+                "name": "Microsoft To Do",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "0.153.5851.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2510.14.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-15",
+                "name": "Bloco de notas do Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "11.2510.14.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Windows App Runtime 1.7 (7000.744.1258.0 x64 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.744.1258.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-15",
+                "name": "WindowsAppRuntime.1.7",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "7000.744.1258.0"
+            },
+            {
+                "arch": "x86",
+                "comments": "Microsoft Windows App Runtime 1.7 (7000.744.1258.0 x86 )",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.744.1258.0_x86__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-15",
+                "name": "WindowsAppRuntime.1.7",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "7000.744.1258.0"
+            },
+            {
+                "arch": "neutral",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.OneDriveSync_25238.1204.1.0_neutral__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-19",
+                "name": "OneDrive",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "25238.1204.1.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Clipchamp.Clipchamp_4.5.10020.0_x64__yxz26nhyzhsrt",
+                "from": "uwp",
+                "install_date": "2026-01-20",
+                "name": "Microsoft Clipchamp",
+                "publisher": "Microsoft Corp.",
+                "system_category": "store",
+                "version": "4.5.10020.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Microsoft Corporation",
+                "folder": "C:\\Program Files\\WindowsApps\\MSTeams_26005.204.4249.1621_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-20",
+                "name": "Microsoft Teams",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "26005.204.4249.1621"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.StartExperiencesApp_1.218.0.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-21",
+                "name": "Aplicativo Start Experiences",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.218.0.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftSolitaireCollection_4.25.1130.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-21",
+                "name": "Solitaire & Casual Games",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "4.25.1130.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.GamingApp_2512.1001.36.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-21",
+                "name": "Xbox",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "2512.1001.36.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftOfficeHub_19.2601.50081.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-22",
+                "name": "Microsoft 365 Copilot",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "19.2601.50081.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.OutlookForWindows_1.2026.114.100_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-22",
+                "name": "Outlook for Windows",
+                "publisher": "Microsoft Corporation",
+                "system_category": "developer",
+                "version": "1.2026.114.100"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\AD2F1837.HPPrinterControl_163.1.1121.0_x64__v10z8vjag6ke6",
+                "from": "uwp",
+                "install_date": "2026-01-22",
+                "name": "HP Smart",
+                "publisher": "HP Inc.",
+                "system_category": "store",
+                "version": "163.1.1121.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\5319275A.51895FA4EA97F_2.2603.101.0_x64__cv1g1gvanyjgm",
+                "from": "uwp",
+                "install_date": "2026-01-23",
+                "name": "WhatsApp Beta",
+                "publisher": "WhatsApp Inc.",
+                "system_category": "store",
+                "version": "2.2603.101.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.DesktopAppInstaller_1.27.459.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-23",
+                "name": "App Installer",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.27.459.0"
+            },
+            {
+                "arch": "x64",
+                "comments": "Power Automate",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.PowerAutomateDesktop_1.0.2058.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-23",
+                "name": "Power Automate",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "1.0.2058.0"
+            },
+            {
+                "arch": "x64",
+                "folder": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_22512.1401.5.0_x64__8wekyb3d8bbwe",
+                "from": "uwp",
+                "install_date": "2026-01-23",
+                "name": "Microsoft Store",
+                "publisher": "Microsoft Corporation",
+                "system_category": "store",
+                "version": "22512.1401.5.0"
+            }
+        ],
+        "sounds": [
+            {
+                "caption": "Tecnologia Intel\u00ae Smart Sound para microfones digitais",
+                "description": "Tecnologia Intel\u00ae Smart Sound para microfones digitais",
+                "manufacturer": "Intel(R) Corporation",
+                "name": "Tecnologia Intel\u00ae Smart Sound para microfones digitais"
+            },
+            {
+                "caption": "Tecnologia Intel\u00ae Smart Sound para \u00e1udio Bluetooth\u00ae",
+                "description": "Tecnologia Intel\u00ae Smart Sound para \u00e1udio Bluetooth\u00ae",
+                "manufacturer": "Intel(R) Corporation",
+                "name": "Tecnologia Intel\u00ae Smart Sound para \u00e1udio Bluetooth\u00ae"
+            },
+            {
+                "caption": "Tecnologia Intel\u00ae Smart Sound para \u00e1udio USB",
+                "description": "Tecnologia Intel\u00ae Smart Sound para \u00e1udio USB",
+                "manufacturer": "Intel(R) Corporation",
+                "name": "Tecnologia Intel\u00ae Smart Sound para \u00e1udio USB"
+            },
+            {
+                "caption": "Realtek Audio",
+                "description": "Realtek Audio",
+                "manufacturer": "Realtek",
+                "name": "Realtek Audio"
+            }
+        ],
+        "storages": [
+            {
+                "description": "Integrated : Bus 1 : Device 0 : Function 0 : Adapter 0",
+                "disksize": 480103,
+                "firmware": "231050WD",
+                "interface": "NVME",
+                "model": "WDC WDS480G2G0C-00AJM0",
+                "name": "PhysicalDisk0",
+                "serial": "23112S806062",
+                "type": "SSD"
+            }
+        ],
+        "usbdevices": [
+            {
+                "caption": "USB Composite Device",
+                "manufacturer": "Sunplus Innovation Technology Inc.",
+                "name": "USB Composite Device",
+                "productid": "28D2",
+                "serial": "01.00.00",
+                "vendorid": "1BCF"
+            },
+            {
+                "caption": "Nano Receiver",
+                "manufacturer": "Logitech, Inc.",
+                "name": "Nano Receiver",
+                "productid": "C534",
+                "vendorid": "046D"
+            },
+            {
+                "caption": "Goodix MOC Fingerprint",
+                "manufacturer": "Shenzhen Goodix Technology Co.,Ltd.",
+                "name": "Goodix MOC Fingerprint",
+                "productid": "63CC",
+                "serial": "UIDCDD64262_XXXX_MOC_B0",
+                "vendorid": "27C6"
+            },
+            {
+                "caption": "AX211 Bluetooth",
+                "manufacturer": "Intel Corp.",
+                "name": "AX211 Bluetooth",
+                "productid": "0033",
+                "vendorid": "8087"
+            }
+        ],
+        "users": [
+            {
+                "domain": "MIMOSTYLE",
+                "login": "joao.machado"
+            }
+        ],
+        "versionclient": "GLPI-Agent_v1.15",
+        "versionprovider": {
+            "comments": [
+                "Provided by Teclib Edition",
+                "Installer built on Mon Jun  9 13:00:00 2025 UTC",
+                "Built with Strawberry Perl 5.40.2",
+                "Built on github actions windows image for glpi-project\/glpi-agent repository"
+            ],
+            "etime": 78,
+            "name": "GLPI",
+            "perl_exe": "C:\\Program Files\\GLPI-Agent\\perl\\bin\\glpi-agent.exe",
+            "perl_version": "v5.40.2",
+            "program": "perl\\bin\\glpi-agent",
+            "version": "1.15"
+        },
+        "videos": [
+            {
+                "chipset": "Intel(R) Iris(R) Xe Graphics Family",
+                "memory": 2047,
+                "name": "Intel(R) Iris(R) Xe Graphics",
+                "resolution": "1920x1080"
+            }
+        ],
+        "virtualmachines": [
+            {
+                "memory": 4096,
+                "name": "Zabbix",
+                "status": "off",
+                "subsystem": "MS HyperV",
+                "uuid": "E5C28602-2502-4054-858D-590E0A0799D4",
+                "vcpu": 6,
+                "vmtype": "hyperv"
+            },
+            {
+                "memory": 2096,
+                "name": "Ubuntu",
+                "status": "running",
+                "subsystem": "MS HyperV",
+                "uuid": "A6E57013-8F09-450C-BE3D-53BDD01C6EB3",
+                "vcpu": 6,
+                "vmtype": "hyperv"
+            },
+            {
+                "memory": 2096,
+                "name": "s",
+                "status": "off",
+                "subsystem": "MS HyperV",
+                "uuid": "E728B090-44D9-4CA2-BA9C-9DB4DE2E0C0B",
+                "vcpu": 6,
+                "vmtype": "hyperv"
+            }
+        ]
+    },
+    "deviceid": "MIMOSP1HSJS04-2026-01-23-11-58-47",
+    "itemtype": "Computer"
+}

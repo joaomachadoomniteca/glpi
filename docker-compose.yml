@@ -1,0 +1,60 @@
+services:
+  mariadb:
+    image: mariadb:10.11
+    container_name: glpi-db
+
+    environment:
+      - MARIADB_ROOT_PASSWORD=root_pass
+      - MARIADB_DATABASE=glpi_db
+      - MARIADB_USER=glpi_user
+      - MARIADB_PASSWORD=M1m05Tyl3@899
+      - PHP_MEMORY_LIMIT=512M
+
+    ports:
+      - "3306:3306"
+
+    volumes:
+      - glpi_db:/var/lib/mysql
+
+    restart: unless-stopped
+
+  glpi:
+    image: glpi/glpi:11.0.5
+    container_name: glpi-app
+
+    depends_on:
+      - mariadb
+
+    environment:
+      - GLPI_DB_HOST=mariadb
+      - GLPI_DB_NAME=glpi_db
+      - GLPI_DB_USER=glpi_user
+      - GLPI_DB_PASSWORD=M1m05Tyl3@899
+
+    volumes:
+      - ./glpi_data:/var/www/html
+
+    restart: unless-stopped
+
+ 
+
+  nginx:
+    image: nginx:latest
+    container_name: glpi-nginx
+
+    ports:
+      - "80:80"
+      - "443:443"
+
+    volumes:
+      - ./glpi.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+
+    depends_on:
+      - glpi
+
+    restart: unless-stopped
+
+volumes:
+  glpi_db:
+    external: true

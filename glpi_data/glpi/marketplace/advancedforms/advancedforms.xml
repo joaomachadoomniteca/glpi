@@ -1,0 +1,62 @@
+<root>
+   <name>Advanced Forms</name>
+   <key>advancedforms</key>
+   <!-- stable, beta, development, alpha, ... -->
+   <state>stable</state>
+   <logo>https://raw.githubusercontent.com/pluginsGLPI/advancedforms/main/logo.png</logo>
+   <description>
+      <short>
+         <!-- Add as many lang tag you want -->
+         <en>Advanced Forms GLPI plugin.</en>
+         <fr>Plugin GLPI Advanced Forms.</fr>
+      </short>
+      <long>
+         <!-- Add as many lang tag you want -->
+         <en>This plugin enable additional features for forms.</en>
+         <fr>Ce plugin propose des fonctionnalités supplémentaires pour les formulaires.</fr>
+      </long>
+   </description>
+   <homepage>https://github.com/pluginsGLPI/advancedforms</homepage>
+   <download>https://github.com/pluginsGLPI/advancedforms/releases</download>
+   <issues>https://github.com/pluginsGLPI/advancedforms/issues</issues>
+   <readme>https://github.com/pluginsGLPI/advancedforms/blob/main/README.md</readme>
+   <authors>
+      <!-- Add as many author tag you want -->
+      <author>Teclib'</author>
+   </authors>
+   <versions>
+      <!-- Add as many version tag you want -->
+      <version>
+         <num>1.0.1</num>
+         <compatibility>~11.0.0</compatibility>
+         <download_url>https://github.com/pluginsGLPI/advancedforms/releases/download/1.0.1/glpi-advancedforms-1.0.1.tar.bz2</download_url>
+      </version>
+      <version>
+         <num>1.0.0</num>
+         <compatibility>~11.0.0</compatibility>
+         <download_url>https://github.com/pluginsGLPI/advancedforms/releases/download/1.0.0/glpi-advancedforms-1.0.0.tar.bz2</download_url>
+      </version>
+      <version>
+         <num>1.0.0-rc1</num>
+         <compatibility>~11.0.0</compatibility>
+         <download_url>https://github.com/pluginsGLPI/advancedforms/releases/download/1.0.0-rc1/glpi-advancedforms-1.0.0-rc1.tar.bz2</download_url>
+      </version>
+   </versions>
+   <langs>
+      <!-- Add as many lang tag you want -->
+      <lang>en_GB</lang>
+      <lang>fr_FR</lang>
+   </langs>
+   <license>MIT</license>
+   <tags>
+      <en>
+         <tag>form</tag>
+      </en>
+      <fr>
+         <tag>formulaire</tag>
+      </fr>
+   </tags>
+   <screenshots>
+      <screenshot>https://raw.githubusercontent.com/pluginsGLPI/advancedforms/main/screenshots/config.png</screenshot>
+   </screenshots>
+</root>

@@ -1,0 +1,627 @@
+/* ================================================================
+   GLPI 11 - Template Omniteca Style
+   Tema escuro moderno com detalhes em laranja
+   ================================================================ */
+
+/* ===== VARIÁVEIS DE CORES ===== */
+:root {
+    --omniteca-dark: #1a2332;
+    --omniteca-dark-light: #243447;
+    --omniteca-orange: #ff6b35;
+    --omniteca-orange-hover: #ff8555;
+    --omniteca-blue-dark: #2d3e50;
+    --omniteca-gray: #8b95a5;
+    --omniteca-gray-light: #b8c1cc;
+    --omniteca-card-bg: #1e2936;
+    --omniteca-border: #2d3e50;
+}
+
+/* ===== RESET E BASE ===== */
+body {
+    background-color: var(--omniteca-dark) !important;
+    color: #e0e6ed !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+#page {
+    background-color: var(--omniteca-dark) !important;
+}
+
+/* ===== CABEÇALHO ===== */
+#header {
+    background-color: var(--omniteca-dark-light) !important;
+    border-bottom: 3px solid var(--omniteca-orange) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3) !important;
+}
+
+#header .navbar {
+    background-color: transparent !important;
+}
+
+/* Logo */
+#header_logo {
+    filter: brightness(0) invert(1);
+}
+
+#header_logo img {
+    max-height: 40px;
+}
+
+/* Barra de pesquisa no header */
+#header .form-control {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: #fff !important;
+    border-radius: 6px !important;
+}
+
+#header .form-control::placeholder {
+    color: var(--omniteca-gray) !important;
+}
+
+#header .form-control:focus {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    border-color: var(--omniteca-orange) !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 53, 0.25) !important;
+}
+
+/* ===== MENU LATERAL ===== */
+#navbar-menu {
+    background-color: var(--omniteca-dark-light) !important;
+    border-right: 1px solid var(--omniteca-border) !important;
+}
+
+/* Itens do menu */
+#navbar-menu .nav-link {
+    color: var(--omniteca-gray-light) !important;
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+    margin: 4px 8px;
+    border-radius: 6px;
+    padding: 10px 15px !important;
+}
+
+#navbar-menu .nav-link:hover {
+    background-color: rgba(255, 107, 53, 0.1) !important;
+    color: #fff !important;
+    border-left-color: var(--omniteca-orange);
+}
+
+#navbar-menu .nav-link.active,
+#navbar-menu .nav-link[aria-expanded="true"] {
+    background-color: rgba(255, 107, 53, 0.15) !important;
+    color: #fff !important;
+    border-left-color: var(--omniteca-orange);
+}
+
+/* Ícones do menu */
+#navbar-menu .nav-link i,
+#navbar-menu .nav-link .ti {
+    color: var(--omniteca-orange) !important;
+    margin-right: 10px;
+}
+
+/* Submenu */
+#navbar-menu .collapse {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    margin: 4px 8px;
+}
+
+#navbar-menu .collapse .nav-link {
+    padding-left: 45px !important;
+    font-size: 0.9rem;
+}
+
+/* ===== ÁREA CENTRAL / DASHBOARD ===== */
+.central,
+.page-body {
+    background-color: var(--omniteca-dark) !important;
+    padding: 20px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background-color: var(--omniteca-card-bg) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4) !important;
+}
+
+.card-header {
+    background-color: transparent !important;
+    border-bottom: 2px solid var(--omniteca-border) !important;
+    color: #fff !important;
+    font-weight: 600;
+    padding: 1rem 1.25rem;
+}
+
+.card-body {
+    color: var(--omniteca-gray-light) !important;
+}
+
+/* Cards de estatísticas/métricas */
+.dashboard-card,
+.card.stats-card {
+    background: linear-gradient(135deg, var(--omniteca-card-bg) 0%, var(--omniteca-dark-light) 100%) !important;
+}
+
+/* ===== WIDGETS DO DASHBOARD ===== */
+.card-counter {
+    background-color: var(--omniteca-card-bg) !important;
+    border-left: 4px solid var(--omniteca-orange) !important;
+    border-radius: 8px !important;
+    padding: 20px !important;
+}
+
+.card-counter.primary {
+    border-left-color: var(--omniteca-orange) !important;
+}
+
+.card-counter.success {
+    border-left-color: #2ecc71 !important;
+}
+
+.card-counter.danger {
+    border-left-color: #e74c3c !important;
+}
+
+.card-counter.warning {
+    border-left-color: #f39c12 !important;
+}
+
+.card-counter .count-numbers {
+    font-size: 2.5rem !important;
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.card-counter .count-name {
+    color: var(--omniteca-gray-light) !important;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ===== TABELAS ===== */
+.table {
+    color: var(--omniteca-gray-light) !important;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: var(--omniteca-dark-light) !important;
+    color: #fff !important;
+    border: none !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    padding: 15px !important;
+}
+
+.table tbody tr {
+    background-color: var(--omniteca-card-bg) !important;
+    border-bottom: 1px solid var(--omniteca-border) !important;
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(255, 107, 53, 0.08) !important;
+}
+
+.table tbody td {
+    border: none !important;
+    padding: 12px 15px !important;
+    color: var(--omniteca-gray-light) !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+}
+
+/* ===== BOTÕES ===== */
+.btn {
+    border-radius: 6px !important;
+    font-weight: 500;
+    padding: 8px 20px !important;
+    transition: all 0.3s ease;
+    border: none !important;
+}
+
+.btn-primary {
+    background-color: var(--omniteca-orange) !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--omniteca-orange-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.4) !important;
+}
+
+.btn-secondary {
+    background-color: var(--omniteca-dark-light) !important;
+    color: #fff !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--omniteca-blue-dark) !important;
+}
+
+.btn-success {
+    background-color: #2ecc71 !important;
+}
+
+.btn-danger {
+    background-color: #e74c3c !important;
+}
+
+.btn-warning {
+    background-color: #f39c12 !important;
+}
+
+/* Botão de ação flutuante */
+.btn-icon {
+    width: 40px;
+    height: 40px;
+    padding: 0 !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50% !important;
+}
+
+/* ===== FORMULÁRIOS ===== */
+.form-control,
+.form-select {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    color: #fff !important;
+    border-radius: 6px !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border-color: var(--omniteca-orange) !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 53, 0.25) !important;
+    color: #fff !important;
+}
+
+.form-control::placeholder {
+    color: var(--omniteca-gray) !important;
+}
+
+.form-label {
+    color: var(--omniteca-gray-light) !important;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+/* Select2 (usado no GLPI) */
+.select2-container--default .select2-selection--single {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    color: #fff !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #fff !important;
+}
+
+.select2-dropdown {
+    background-color: var(--omniteca-card-bg) !important;
+    border: 1px solid var(--omniteca-border) !important;
+}
+
+.select2-results__option {
+    background-color: var(--omniteca-card-bg) !important;
+    color: var(--omniteca-gray-light) !important;
+}
+
+.select2-results__option--highlighted {
+    background-color: var(--omniteca-orange) !important;
+    color: #fff !important;
+}
+
+/* ===== BADGES ===== */
+.badge {
+    border-radius: 6px !important;
+    padding: 0.4em 0.8em !important;
+    font-weight: 500;
+}
+
+.badge-primary {
+    background-color: var(--omniteca-orange) !important;
+}
+
+.badge-secondary {
+    background-color: var(--omniteca-gray) !important;
+}
+
+/* ===== ALERTAS/NOTIFICAÇÕES ===== */
+.alert {
+    border-radius: 8px !important;
+    border-left: 4px solid;
+    background-color: var(--omniteca-card-bg) !important;
+    color: var(--omniteca-gray-light) !important;
+}
+
+.alert-success {
+    border-left-color: #2ecc71 !important;
+}
+
+.alert-danger {
+    border-left-color: #e74c3c !important;
+}
+
+.alert-warning {
+    border-left-color: #f39c12 !important;
+}
+
+.alert-info {
+    border-left-color: #3498db !important;
+}
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb {
+    background-color: transparent !important;
+    padding: 1rem 0;
+}
+
+.breadcrumb-item {
+    color: var(--omniteca-gray) !important;
+}
+
+.breadcrumb-item.active {
+    color: var(--omniteca-orange) !important;
+}
+
+.breadcrumb-item a {
+    color: var(--omniteca-gray-light) !important;
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    color: var(--omniteca-orange) !important;
+}
+
+/* ===== MODAL ===== */
+.modal-content {
+    background-color: var(--omniteca-card-bg) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 12px !important;
+}
+
+.modal-header {
+    border-bottom: 2px solid var(--omniteca-border) !important;
+    background-color: var(--omniteca-dark-light) !important;
+}
+
+.modal-title {
+    color: #fff !important;
+}
+
+.modal-body {
+    color: var(--omniteca-gray-light) !important;
+}
+
+.modal-footer {
+    border-top: 1px solid var(--omniteca-border) !important;
+    background-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* ===== TABS ===== */
+.nav-tabs {
+    border-bottom: 2px solid var(--omniteca-border) !important;
+}
+
+.nav-tabs .nav-link {
+    color: var(--omniteca-gray) !important;
+    border: none !important;
+    border-bottom: 2px solid transparent !important;
+    background-color: transparent !important;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--omniteca-gray-light) !important;
+    border-bottom-color: var(--omniteca-gray) !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--omniteca-orange) !important;
+    background-color: transparent !important;
+    border-bottom-color: var(--omniteca-orange) !important;
+}
+
+.tab-content {
+    background-color: transparent !important;
+    padding: 20px 0;
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown-menu {
+    background-color: var(--omniteca-card-bg) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+}
+
+.dropdown-item {
+    color: var(--omniteca-gray-light) !important;
+    transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(255, 107, 53, 0.1) !important;
+    color: #fff !important;
+}
+
+.dropdown-divider {
+    border-top: 1px solid var(--omniteca-border) !important;
+}
+
+/* ===== SCROLLBAR PERSONALIZADA ===== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--omniteca-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--omniteca-orange);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--omniteca-orange-hover);
+}
+
+/* ===== GRÁFICOS (Chart.js) ===== */
+canvas {
+    filter: brightness(1.1);
+}
+
+/* ===== PÁGINA DE LOGIN ===== */
+#login-page {
+    background: linear-gradient(135deg, var(--omniteca-dark) 0%, var(--omniteca-blue-dark) 100%) !important;
+}
+
+.login-card {
+    background-color: rgba(30, 41, 54, 0.95) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+.login-card .card-header {
+    border-bottom: 3px solid var(--omniteca-orange) !important;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: var(--omniteca-orange) !important;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--omniteca-orange-hover) !important;
+}
+
+/* ===== PAGINAÇÃO ===== */
+.pagination .page-link {
+    background-color: var(--omniteca-card-bg) !important;
+    border: 1px solid var(--omniteca-border) !important;
+    color: var(--omniteca-gray-light) !important;
+}
+
+.pagination .page-link:hover {
+    background-color: rgba(255, 107, 53, 0.1) !important;
+    border-color: var(--omniteca-orange) !important;
+    color: #fff !important;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--omniteca-orange) !important;
+    border-color: var(--omniteca-orange) !important;
+    color: #fff !important;
+}
+
+/* ===== TOOLTIPS ===== */
+.tooltip-inner {
+    background-color: var(--omniteca-dark-light) !important;
+    border: 1px solid var(--omniteca-orange) !important;
+}
+
+.tooltip.bs-tooltip-top .tooltip-arrow::before {
+    border-top-color: var(--omniteca-orange) !important;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px;
+    height: 8px;
+}
+
+.progress-bar {
+    background-color: var(--omniteca-orange) !important;
+    border-radius: 10px;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 15px;
+    }
+    
+    #navbar-menu {
+        background-color: var(--omniteca-dark) !important;
+    }
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card,
+.btn,
+.table {
+    animation: fadeIn 0.3s ease;
+}
+
+/* ===== CUSTOMIZAÇÕES ESPECÍFICAS DO GLPI ===== */
+
+/* Ticket status */
+.ticket-status-new {
+    background-color: var(--omniteca-orange) !important;
+}
+
+.ticket-status-assigned {
+    background-color: #3498db !important;
+}
+
+.ticket-status-solved {
+    background-color: #2ecc71 !important;
+}
+
+.ticket-status-closed {
+    background-color: var(--omniteca-gray) !important;
+}
+
+/* Timeline */
+.timeline-item {
+    border-left: 2px solid var(--omniteca-orange) !important;
+}
+
+/* Footer */
+#footer {
+    background-color: var(--omniteca-dark-light) !important;
+    border-top: 1px solid var(--omniteca-border) !important;
+    color: var(--omniteca-gray) !important;
+}

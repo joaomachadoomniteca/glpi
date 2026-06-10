@@ -1,0 +1,9 @@
+<?php
+class DB extends DBmysql {
+   public $dbhost = 'mariadb';        // Nome do serviço no docker-compose
+   public $dbuser = 'glpi_user';      // Usuário definido no YAML
+   public $dbpassword = 'M1m05Tyl3@899'; 
+   public $dbname = 'glpi_db';        // Nome do banco definido no YAML
+   public $dbport = '3306';
+   public $use_utf8mb4 = true;
+}
